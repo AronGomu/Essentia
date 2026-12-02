@@ -47,6 +47,9 @@ CORNER_SCAN_DIVISOR = 10
 # Print masters come from the export template, never from Preferences -> Export
 # scale, so the size is identical on every machine. 1500 x 2092 is 600 DPI at
 # 63.5 x 88.9 mm, exactly 4x the stylesheet's native 375 x 523.
+DISPLAY_TEMPLATE = "essentia-display.mse-export-template"
+DISPLAY_WIDTH = 750
+DISPLAY_HEIGHT = 1046
 PRINT_TEMPLATE = "essentia-print.mse-export-template"
 PRINT_WIDTH = 1500
 PRINT_HEIGHT = 2092
@@ -378,9 +381,9 @@ def export(project: Path, output: Path, config: MSEConfig, *, quiet: bool = Fals
         for card in cards:
             validate_export_name(card.name)
         temporary_path = Path(temporary)
-        pattern = str(temporary_path / "{card.name}.png")
+        target = temporary_path / "display.txt"
         result = subprocess.run(
-            [str(config.cli), "--export-images", str(project), pattern],
+            [str(config.cli), "--export", DISPLAY_TEMPLATE, str(project), str(target)],
             capture_output=True,
             text=True,
             timeout=300,
@@ -390,7 +393,7 @@ def export(project: Path, output: Path, config: MSEConfig, *, quiet: bool = Fals
             raise RuntimeError(
                 f"MSE export failed ({result.returncode})\nstdout={result.stdout}\nstderr={result.stderr}"
             )
-        exports = sorted(temporary_path.glob("*.png"))
+        exports = sorted(temporary_path.rglob("*.png"))
         if len(exports) != len(cards):
             raise MSESourceError(f"MSE exported {len(exports)} PNGs; expected {len(cards)}")
         actual_by_key: dict[str, Path] = {}
@@ -399,7 +402,12 @@ def export(project: Path, output: Path, config: MSEConfig, *, quiet: bool = Fals
             if key in actual_by_key:
                 raise MSESourceError(f"MSE export filename collision: {exported.name}")
             actual_by_key[key] = exported
-            decode_png(exported)
+            width, height = decode_png(exported)
+            if (width, height) != (DISPLAY_WIDTH, DISPLAY_HEIGHT):
+                raise MSESourceError(
+                    f"display render {exported.name} is {width}x{height}, "
+                    f"expected {DISPLAY_WIDTH}x{DISPLAY_HEIGHT}"
+                )
             make_white_corners_transparent(exported)
             decode_png(exported)
         expected_by_key: dict[str, object] = {}

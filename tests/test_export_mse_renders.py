@@ -55,8 +55,8 @@ class WhiteCornerTransparencyTests(unittest.TestCase):
 
     @staticmethod
     def make_opaque_render(path: Path) -> None:
-        image = Image.new("RGB", (20, 28), "white")
-        ImageDraw.Draw(image).rounded_rectangle((0, 0, 19, 27), radius=4, fill="black")
+        image = Image.new("RGB", (750, 1046), "white")
+        ImageDraw.Draw(image).rounded_rectangle((0, 0, 749, 1045), radius=30, fill="black")
         image.save(path)
 
     @staticmethod
@@ -127,8 +127,8 @@ class WhiteCornerTransparencyTests(unittest.TestCase):
             config = self.make_config(root)
 
             def fake_run(command: list[str], **_: object) -> subprocess.CompletedProcess[str]:
-                pattern = command[3]
-                exported = Path(pattern.replace("{card.name}", "Card One"))
+                self.assertEqual(command[1:3], ["--export", export_mse_renders.DISPLAY_TEMPLATE])
+                exported = Path(command[4]).parent / "Card One.png"
                 self.make_opaque_render(exported)
                 return subprocess.CompletedProcess(command, 0, "", "")
 
@@ -138,7 +138,7 @@ class WhiteCornerTransparencyTests(unittest.TestCase):
             with Image.open(output / "Card One.png") as rendered:
                 self.assertEqual(rendered.mode, "RGBA")
                 self.assertEqual(rendered.getpixel((0, 0))[3], 0)
-                self.assertEqual(rendered.getpixel((10, 14))[3], 255)
+                self.assertEqual(rendered.getpixel((375, 523))[3], 255)
             self.assertEqual(
                 provenance["schemaVersion"], export_mse_renders.PROVENANCE_SCHEMA
             )
@@ -157,8 +157,8 @@ class WhiteCornerTransparencyTests(unittest.TestCase):
             marker.write_text("keep", encoding="utf-8")
 
             def fake_run(command: list[str], **_: object) -> subprocess.CompletedProcess[str]:
-                exported = Path(command[3].replace("{card.name}", "Card One"))
-                Image.new("RGB", (20, 28), (254, 254, 254)).save(exported)
+                exported = Path(command[4]).parent / "Card One.png"
+                Image.new("RGB", (750, 1046), (254, 254, 254)).save(exported)
                 return subprocess.CompletedProcess(command, 0, "", "")
 
             with patch.object(export_mse_renders.subprocess, "run", side_effect=fake_run):
@@ -173,6 +173,21 @@ class WhiteCornerTransparencyTests(unittest.TestCase):
                     )
 
             self.assertEqual(marker.read_text(encoding="utf-8"), "keep")
+
+    def test_export_rejects_low_resolution_output(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            project = self.make_project(root)
+            output = root / "renders"
+
+            def fake_run(command: list[str], **_: object) -> subprocess.CompletedProcess[str]:
+                Image.new("RGB", (375, 523), "white").save(Path(command[4]).parent / "Card One.png")
+                return subprocess.CompletedProcess(command, 0, "", "")
+
+            with patch.object(export_mse_renders.subprocess, "run", side_effect=fake_run):
+                with self.assertRaisesRegex(export_mse_renders.MSESourceError, "expected 750x1046"):
+                    export_mse_renders.export(project, output, self.make_config(root))
+            self.assertFalse(output.exists())
 
     def test_pixel_hash_matches_full_rgba_bytes_across_chunks(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

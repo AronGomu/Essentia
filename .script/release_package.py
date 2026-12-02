@@ -39,7 +39,7 @@ from mse_content import (  # noqa: E402
 CARDS_ROOT = REPO_ROOT / "cards_mse"
 IDENTITIES_PATH = REPO_ROOT / "website" / "content" / "identities.json"
 PUBLIC_STAGES = {"01_alpha", "02_beta", "03_release"}
-STAMP_SCHEMA = 2
+STAMP_SCHEMA = 3
 STAMP_ROOT = REPO_ROOT / ".cache" / "mse-rebuild"
 VENDOR_MANIFEST_PATH = REPO_ROOT / "MSE" / "manifest.json"
 # Files the rebuild itself writes. They are outputs, so hashing them would make

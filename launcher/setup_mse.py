@@ -39,7 +39,7 @@ MSE_PACKAGES_DIR = REPO_ROOT / "mse_packages"
 # in black on a transparent plate) can only be declared in the game package --
 # the same block in a stylesheet is ignored. Files listed here are exempted from
 # the manifest check in `main`; everything else in the package stays upstream.
-REPO_PACKAGES = ("essentia-print.mse-export-template", "magic.mse-game")
+REPO_PACKAGES = ("essentia-display.mse-export-template", "essentia-print.mse-export-template", "magic.mse-game")
 EXECUTABLE_CANDIDATES = ("bin/magicseteditor", "bin/mse")
 CLI_CANDIDATES = ("bin/magicseteditor", "bin/mse")
 FONT_DIR_CANDIDATES = ("fonts",)

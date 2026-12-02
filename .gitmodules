@@ -1,0 +1,3 @@
+[submodule "MSE-Full-AI"]
+	path = MSE-Full-AI
+	url = https://github.com/AronGomu/MSE-Full-AI.git

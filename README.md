@@ -8,6 +8,21 @@ Card fields live only in folder-form MSE projects under [`cards_mse/`](cards_mse
 
 ## First-time MSE setup
 
+Clone Essentia together with the MSE-Full-AI source submodule:
+
+```bash
+git clone --recurse-submodules https://github.com/AronGomu/Essentia.git
+# For an existing clone:
+git submodule update --init --recursive
+```
+
+[`MSE-Full-AI/`](MSE-Full-AI/) pins the renderer source repository. When it contains
+all required source inputs, pass `--source MSE-Full-AI` to the setup command below.
+A README-only checkout does not supply binaries, fonts, or HD artwork; the
+verified HD frame inputs are still required. Display exports request 750 × 1046
+pixels directly from MSE; print exports request 1500 × 2092. Output dimensions do
+not establish that the underlying bitmap assets are HD.
+
 Magic Set Editor lives under [`MSE/`](MSE/). Payload is local-only; schema-v2
 `manifest.json` separately pins upstream, staged HD overlay, and final hashes. Fresh
 setup needs Full Magic Pack commit `71b382d5da74efd533ae25a23ac324a80c3dfeb4` plus
