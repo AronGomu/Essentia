@@ -18,8 +18,9 @@ git submodule update --init --recursive
 
 [`MSE-Full-AI/`](MSE-Full-AI/) pins the renderer source repository. When it contains
 all required source inputs, pass `--source MSE-Full-AI` to the setup command below.
-A README-only checkout does not supply binaries, fonts, or HD artwork; the
-verified HD frame inputs are still required. Display exports request 750 × 1046
+The submodule contains 2× upscaled community frame inputs under
+`MSE-Full-AI/hd_inputs/frames`. The native binary and fonts are still separate
+local prerequisites. Display exports request 750 × 1046
 pixels directly from MSE; print exports request 1500 × 2092. Output dimensions do
 not establish that the underlying bitmap assets are HD.
 
@@ -29,7 +30,7 @@ setup needs Full Magic Pack commit `71b382d5da74efd533ae25a23ac324a80c3dfeb4` pl
 the four owner-supplied packs staged under ignored `hd_inputs/frames/`:
 
 ```bash
-python launcher/setup_mse.py --source "/path/to/Full-Magic-Pack" --hd-frames hd_inputs/frames
+python launcher/setup_mse.py --source "/path/to/Full-Magic-Pack" --hd-frames MSE-Full-AI/hd_inputs/frames
 ```
 
 One command validates/copies upstream files, installs deterministic HD transforms,
