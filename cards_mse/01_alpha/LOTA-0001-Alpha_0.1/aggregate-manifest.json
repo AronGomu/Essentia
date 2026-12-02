@@ -2,36 +2,36 @@
   "aggregate": "LOTA-0001-Alpha_0.1_all_cards.mse-set",
   "cards": [
     {
-      "contentHash": "4b0cd5a238bd4af36439d094c8e7106c178d889c68fbdf46d7ae1bceb2a5e8cb",
+      "contentHash": "b736b2cced0d5a6f996e1c7cd4b59539db33842fed088d8472aba806e65acce9",
       "files": {
         "image": "8e20cf4e4306e535325873dbad7d2beb0bff36fd5d6694a1bdbdc63bf51c3838"
       },
       "name": "Ash Blossom & Joyous Spring",
       "output": "card ash-blossom-and-joyous-spring",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card ash blossom  joyous spring",
-      "sourceHash": "a6cf387c8c094bc307e48c15da69cda596df60f5a9bce0c8a5ebd142b985d59e",
+      "sourceHash": "51c2b51c1b329fa6ad6c7b449e6ca85b790b87fe78c2f2191b3a5719fe8bd1a1",
       "stableId": "ash-blossom-and-joyous-spring"
     },
     {
-      "contentHash": "2d1b1194b839b4f9e6833ed466439ce8ac87f4ebb2c42a0dabd35b5b484fa4ec",
+      "contentHash": "6187f64946cdd661fc9dbf82d88aecdd2192c79a1309cdea28afce167b84c31e",
       "files": {
         "image": "bf9abeeb1d7f928aa5d81d2339c272838c2ad82355c722453ff378803412d2d3"
       },
       "name": "Bagooska",
       "output": "card bagooska",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card bagooska",
-      "sourceHash": "ba555f177923b64bfe9e21b197cc0e8df3f9b513923c2c2cc8e228ef1bd1909f",
+      "sourceHash": "252e1891b4c6c3016c2550f34f5058ef8a4efffe486aebe9bd88c3f6d0459a86",
       "stableId": "bagooska"
     },
     {
-      "contentHash": "281e80fbf1c6500a1289d140df256e75c9219534d096a7a5caf575addb482b5f",
+      "contentHash": "fd4cc57e5469768a8c03301a82062b0c36c7f43262d6a0062246d9781a2adc98",
       "files": {
         "image": "ef82ab5be315e19c50712217f961e11a9ff629a80120bfc49d5cba810d52a3c1"
       },
       "name": "Book of Moon",
       "output": "card book-of-moon",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card book of moon",
-      "sourceHash": "364e063b891e5f3abf4b04688015579bdc1dd7efc02926c1b7895dff40dfdf34",
+      "sourceHash": "b5a3d9f61faf71c87d9ea3fff57fb2c8785633d685cf43f70a29c0bddeab4836",
       "stableId": "book-of-moon"
     },
     {
@@ -42,29 +42,29 @@
       "name": "Burning Abyss - Alich",
       "output": "card burning-abyss-alich",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - alich",
-      "sourceHash": "6aa5fbc9d658062a5c9ba4270a89bd15efd33b9cbb672dbe98003726a1599742",
+      "sourceHash": "8da2d47ed671149cb7a580bcca6841723c9211ebfcb224bfbaed7c87343eb5f8",
       "stableId": "burning-abyss-alich"
     },
     {
-      "contentHash": "af4c0741afd5a7025aa937a104515e02fc0a324c66367d867a5f26b429a4e604",
+      "contentHash": "79b14b16471221962f1943e29dce34165ab264da611e7ead760851d5bb586837",
       "files": {
         "image": "f28296f0f59d3fbf9c4ee5b45b64bec1b05e89112fd7e718250d7f5e1be0f34b"
       },
       "name": "Burning Abyss - Barbar",
       "output": "card burning-abyss-barbar",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - barbar",
-      "sourceHash": "f1c8f26748bdc8334c7f3db8898e137f97ad5a0743180341aa54c551618a7bc9",
+      "sourceHash": "032c6a401c9f6d073b8fb4622bcded8969b51ad528b39f6ebd4b2c0498bc21e4",
       "stableId": "burning-abyss-barbar"
     },
     {
-      "contentHash": "9147a2def28b94107e65c6f32cee3fcd8928e96843fdf9b3215b9e15bd91ee6f",
+      "contentHash": "ffcb63e5a92df2d6f698bf858792aad36f0b2db2620159e378766863f18352d0",
       "files": {
         "image": "95d467a8ac7a9a27209fec7e558804420d776c566a79644ce974a03d9ebb048f"
       },
       "name": "Burning Abyss - Cagna",
       "output": "card burning-abyss-cagna",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - cagna",
-      "sourceHash": "c1f87cf1e6c7ca3e585c7c430b9427081a6e272a14507c6fd319c172eecd8352",
+      "sourceHash": "3d10be3ddb09783f6a80a1ed2840499f7b08b6ec9b5a8278ec6f0b32e1fb6f93",
       "stableId": "burning-abyss-cagna"
     },
     {
@@ -75,29 +75,29 @@
       "name": "Burning Abyss - Calcab",
       "output": "card burning-abyss-calcab",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - calcab",
-      "sourceHash": "f4dfd9e094a28a331106605de1c20d5eb5123c8321554cae8751891da61ef98f",
+      "sourceHash": "f47ee0f6170dd2a8ef0a3546bfd0a64d9cdf345557a148a09f5af874d1715c8a",
       "stableId": "burning-abyss-calcab"
     },
     {
-      "contentHash": "f8492ac9addcc3950d7fa2827983d2454772996f2014d2d006f967a4dc621ab8",
+      "contentHash": "73e38f2d3cea5d2408ba0d2dd533c31d0732668e3603d0d046b5adf2c3bbb164",
       "files": {
         "image": "8eedec4b29d7fd2a7e9d16d0cbb8eb6d205f4d8b44e05590ab37921516768ef8"
       },
       "name": "Burning Abyss - Cir",
       "output": "card burning-abyss-cir",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - cir",
-      "sourceHash": "41cb572a502f0cbfbc5fbfb6ee236ae96934c8b5a960d688e673497cbe6a35a6",
+      "sourceHash": "96eab247c183d0b9f4d1465b676de2084a5832aed0b3af717e91517a4be6d708",
       "stableId": "burning-abyss-cir"
     },
     {
-      "contentHash": "164213967a50ade6175534fff51b529c8de06f4b7a1d67ad98556719c0100221",
+      "contentHash": "47ac6fe9012eecf9538611eb87adef994bafc873700d806cb9168302e31ceb9d",
       "files": {
         "image": "d1f38075bc07f463308735ef5d093d02e86f25e7ac286203d50ff372e9e2e8eb"
       },
       "name": "Burning Abyss - Dante",
       "output": "card burning-abyss-dante",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - dante",
-      "sourceHash": "491a98a8294c0c2fcb9febbb8401533867c4509360d616a05bbf6c1f8366cf49",
+      "sourceHash": "2fc6e4cd998ebb296fc096019895a41c6ac66e52b8f6635c040198236bd6b370",
       "stableId": "burning-abyss-dante"
     },
     {
@@ -108,7 +108,7 @@
       "name": "Burning Abyss - Draghig",
       "output": "card burning-abyss-draghig",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - draghig",
-      "sourceHash": "f0f1ded5ddc559b5160cdb278e85b128210aa0570bac75bd06dae97f92af91df",
+      "sourceHash": "396ac1e86b137619f791a9fb301c42562a32b989ee78da2f1c43275586e0b6e0",
       "stableId": "burning-abyss-draghig"
     },
     {
@@ -119,73 +119,73 @@
       "name": "Burning Abyss - Farfa",
       "output": "card burning-abyss-farfa",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - farfa",
-      "sourceHash": "2c435d565aca36f9f738b860df01e754ce340c47ec4c6f042f11a96ad630d275",
+      "sourceHash": "554cd7f86928ceca7c29ace507df6bbb007bba99cde799dfb4a6d2edcc19d20c",
       "stableId": "burning-abyss-farfa"
     },
     {
-      "contentHash": "55bc75236a13ee23236dbc58d8d9549c8db5f33eccdc80c34edd73a480932067",
+      "contentHash": "937f8764e05ced31419e8d3f8bbcf4131a7df121e83916be0347d72f4a523251",
       "files": {
         "image": "83bef89426348445b173fa9a2311767dc8fe5ee1d7eb36fac62d6983be92ee2b"
       },
       "name": "Burning Abyss - Fire Lake",
       "output": "card burning-abyss-fire-lake",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - fire lake",
-      "sourceHash": "d143bb94717f6374a828fceaab684307774bc64c26d85176c6d6834360fefa07",
+      "sourceHash": "1b9add7a115c04bf5975902ce8498063d7c04f1605798bcfd3ceeefce3be1402",
       "stableId": "burning-abyss-fire-lake"
     },
     {
-      "contentHash": "2377454f80c3fe2f7ea0ca2560fe19ad9f7560873aac621221c1edc28f429d77",
+      "contentHash": "d05bdae2e7c6b8d5cb4b75ccf9c5feec08b65431f4f5fd159377677e52f725fa",
       "files": {
         "image": "30c11d27c2b21e4073aaadbe2b952732836a31ed351012764b50ac00bdba3357"
       },
       "name": "Burning Abyss - Graff",
       "output": "card burning-abyss-graff",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - graff",
-      "sourceHash": "d43241b4ad8e76406d06d77b36cb27810e4bb2f659ec40dd4702525a30ac29f0",
+      "sourceHash": "98da657a20d1c835329da0c08827a32354b6f78a7a973ccb8ddb26a93ae1280f",
       "stableId": "burning-abyss-graff"
     },
     {
-      "contentHash": "a5b0d35369c6a2cd2078f83a36003d33b233ec75624c169207ac0e03ff3da681",
+      "contentHash": "a3b1fa7cc4ddfbb86c9cf19ff129d84b14a36a1e36181ace1a6836887295af33",
       "files": {
         "image": "9bd8548496f5028c3a14a6f7c17db0e0768760ace7b415cda2e146c4642ae102"
       },
       "name": "Burning Abyss - Libic",
       "output": "card burning-abyss-libic",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - libic",
-      "sourceHash": "f31aed685ddd899c5a7f9f75bcc41cec9f6f7833020f93aa4a0dd6f5c562fc67",
+      "sourceHash": "026b74821ddd62edf2c596d03e3b503bf8dc73e993b6953e23f4d40283553bcf",
       "stableId": "burning-abyss-libic"
     },
     {
-      "contentHash": "a15a40f2b0dfd9f93bc84186f499d089b56871f61ff4b4987de5f51669efebc5",
+      "contentHash": "89639dff8cfeeb6d2972275ecf05481c82d1de2ae0a22674a8110561d176b3f9",
       "files": {
         "image": "0a789a65cf7a5adcd7f934b6677b3a23a07de7d781f17531a2ae4b57a57fa448"
       },
       "name": "Burning Abyss - Rubic",
       "output": "card burning-abyss-rubic",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - rubic",
-      "sourceHash": "7888a79f3a6745d0563f7855f42e1950030e7f744c403df2daac2deeeae19d1f",
+      "sourceHash": "9f51814c8446a3d8e48c3440deef3d7f0f0022990f9e89cf459c8e83630c32c4",
       "stableId": "burning-abyss-rubic"
     },
     {
-      "contentHash": "956ce682b876d87499b3c8d4762be6231f63f04c214fc353455e6a865ccc7f0f",
+      "contentHash": "332bdeb6122c5c6b35426e240172ed54a37672982c923fd8b91f218d98b570f5",
       "files": {
         "image": "cd7a8bdbf6fc9e7f4f525d24006cce318beaf53087dfb7ec2a0ce984de67cbca"
       },
       "name": "Burning Abyss - Scarm",
       "output": "card burning-abyss-scarm",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - scarm",
-      "sourceHash": "5f26bb235dc93fc41f8aa13fbeb7638dea845f119fe8fddfdc37a8b7eefddd22",
+      "sourceHash": "e7005c5682d1e0c3b8a3d8e12432ddd9cadae9e50ac747cd93127682a4f8d528",
       "stableId": "burning-abyss-scarm"
     },
     {
-      "contentHash": "5b98d1231a8bf5c601467f6c8fe14e9745f0e02844c18916708497481a3a9a2e",
+      "contentHash": "2d1c498e1ccf45b6b300c562a671b8571b9e5d7efd2af0bb30476128fb13693b",
       "files": {
         "image": "2fb897ca8e03a5e8b60df3f5a47f5f07888ba49116689442404895c0a8347d25"
       },
       "name": "Burning Abyss - Traveler",
       "output": "card burning-abyss-traveler",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - traveler",
-      "sourceHash": "06b64d52e873f65ff45dc3df26bb599898670e58b973c6756910c1308d3e1d1b",
+      "sourceHash": "dc225033426e2684cce65f170d614cccc529575288f4d6ab2dd4e32dec7a4550",
       "stableId": "burning-abyss-traveler"
     },
     {
@@ -196,29 +196,40 @@
       "name": "Burning Abyss - Virgil",
       "output": "card burning-abyss-virgil",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card burning abyss - virgil",
-      "sourceHash": "6e2a92227fee95122ab0e28ccf2ec68bac490f9ece1587e9dac2569ee07e2c65",
+      "sourceHash": "a8a1d3b18f516176fd892ccf5f90b6f8b7a724bfe0044dd2fcaa0be899567110",
       "stableId": "burning-abyss-virgil"
     },
     {
-      "contentHash": "7f3e2d74782d00e9b249777d61f0d906cf03b7f2c00665c4f3fafb93d30ddf79",
+      "contentHash": "76f0db2a0ffeba7d806c074275fa1e91888869633a612a709e986317fb08bdee",
+      "files": {
+        "image": "854c5ef346acb0266c516640522ba73e4628b041c73e264ece8db59b77cdf85f"
+      },
+      "name": "Curse of the Shadow Prison",
+      "output": "card curse-of-the-shadow-prison",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card curse of the shadow prison",
+      "sourceHash": "160d5816a7406cce3b05ed3f9585feca70f8df3995a001c09c08052a2209d135",
+      "stableId": "curse-of-the-shadow-prison"
+    },
+    {
+      "contentHash": "58615fb4281af62862a67dd47f91086a2a8a4d6f69367b005b44620e8ab41f51",
       "files": {
         "image": "92f97823fa532ab238ee3b6af6fc1f500b56cfa2eb8998ded1c8c7db55730827"
       },
       "name": "D.D. Crow",
       "output": "card d-d-crow",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card d.d. crow",
-      "sourceHash": "f397115d1544424971d9251d6e4656ff9e16ce10d86598ddf085ab746d3a58e1",
+      "sourceHash": "b73966879563417f70c532bd19f6ebc0444929d07cc9dd2f33e32e72fadfd4eb",
       "stableId": "d-d-crow"
     },
     {
-      "contentHash": "550b7659cd55a3b2aad66d17eb980034b9692d8fbff4aec485cd83b8034ba1f7",
+      "contentHash": "e1a53a0cbc621e333680201a0d20366ea5d6be4d1091a6d4857daf9260199dcf",
       "files": {
         "image": "fb05c7ba0a74b3d5042a6f8bf8b80a7fce753e8432f5adba8a32505b43652b2f"
       },
       "name": "Daigusto Emeral",
       "output": "card daigusto-emeral",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card daigusto emeral",
-      "sourceHash": "b3f04490cb87da2f4da669f591163e75dbb00b382b6c6375994327bc4083bee2",
+      "sourceHash": "aeb2c43fe5026b74c6731e296cf6dc7e26d31226fb5e0d11610c87a59cc34dc7",
       "stableId": "daigusto-emeral"
     },
     {
@@ -229,40 +240,128 @@
       "name": "Dark Hole",
       "output": "card dark-hole",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card dark hole",
-      "sourceHash": "b62699464291c0f6d809318ce5f8dcc41e55cc982f9d119eb86bd2597298bd03",
+      "sourceHash": "67b9caa6ba11c993a753c9e4800c1d455e252506f9a38255c392265678de898d",
       "stableId": "dark-hole"
     },
     {
-      "contentHash": "cb4bb1af2468cf7515f76db3e484febd779c842e2a739c4a939d83d41d2a9455",
+      "contentHash": "4822c07a3afa90a0d38f7616cf8e246b94dd964f3698d1d8ae8ced3f086585da",
       "files": {
         "image": "3271ae35f7e172ad5f2ea149184ac821b2f9ecd62bfd0540767c6ba51abf3aca"
       },
       "name": "Downerd Magician",
       "output": "card downerd-magician",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card downerd magician",
-      "sourceHash": "c9ccc0b76ff70aef7887a7e8c659df2df09834b8025ed04e1665f07e5b8a1f1f",
+      "sourceHash": "fc483ccc9d9c722413514afee7dd3debfa6d9d2ee295e52c6f212a66dbabb9dd",
       "stableId": "downerd-magician"
     },
     {
-      "contentHash": "88854717b8fa86db2b03ef582292a9f340760d57661970185d78e7f0efadab73",
+      "contentHash": "1bf17d46f902ef4c4288e5d242ee680b033787029421fcf21bab3c4bad9b5531",
       "files": {
         "image": "3bc4be446efd84e0f4be821ad13ad8b3d301558650251a32e79ea74bd49b3aaf"
       },
       "name": "Effect Veiler",
       "output": "card effect-veiler",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card effect veiler",
-      "sourceHash": "67281eea339770eb743b3dc4fb680e99320675cf499ee1827e13deda829b7671",
+      "sourceHash": "f779c4d6a6d0e26c1710d6b9a7dac9128fc4f873561dfa28fd231caa6d3e9928",
       "stableId": "effect-veiler"
     },
     {
-      "contentHash": "7e81611707fcffdca378f1a72a24cc0a9a5f3301b85ef81cd5aea952b1f7bf18",
+      "contentHash": "68f196e877421e4bd94b436a93b74ebb877d2194816de7b1b3d250c1da763dcb",
+      "files": {
+        "image": "5b8001540793b50554fcec5cfd9beb73375cc1de14f6c46832fc396e8cbf71eb"
+      },
+      "name": "El Shaddoll - Anoyatyllis",
+      "output": "card el-shaddoll-anoyatyllis",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - anoyatyllis",
+      "sourceHash": "ea1d5a7f7bd314828b273ee241a91191417799220aa659521c67e6f0af486dc7",
+      "stableId": "el-shaddoll-anoyatyllis"
+    },
+    {
+      "contentHash": "4af2b27546991f5e89c266ae79b37fe1a96d62936f619f9c1dc08173f3ce5c0f",
+      "files": {
+        "image": "8d9edfa20fc5d2d09e0d6943a88bc6c4e591c3680d6812bbe5d824452937b92d"
+      },
+      "name": "El Shaddoll - Apkallone",
+      "output": "card el-shaddoll-apkallone",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - apkallone",
+      "sourceHash": "6ef24aa95063b3ee7ffce22445c6733fb86ed58896b89affc028dd5dba434317",
+      "stableId": "el-shaddoll-apkallone"
+    },
+    {
+      "contentHash": "b56585e767df8ffb7d66283ead05166c2b1a790bb428c29b5321d78dc3f6a2f2",
+      "files": {
+        "image": "011fc8dc124aa9ebe12d95de8fae91d6346f0338ecc3309da84e09cbc3c6002e"
+      },
+      "name": "El Shaddoll - Construct",
+      "output": "card el-shaddoll-construct",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - construct",
+      "sourceHash": "c05fadb273b07ed1eb52bc8f04033ccb70f2b2db4fe0f0b27585d62ef78ee6cc",
+      "stableId": "el-shaddoll-construct"
+    },
+    {
+      "contentHash": "7dac5a308ef7ca42f2ccdaf860023d2478f534e07baec0e80303e01b5233bcb5",
+      "files": {
+        "image": "b6be10b1f6e069c518748d8c85348676bd89677e1fe5d449179879dd89832b93"
+      },
+      "name": "El Shaddoll - Fusion",
+      "output": "card el-shaddoll-fusion",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - fusion",
+      "sourceHash": "11a51c6a536f159cbf80e49572223d07d9a566a24f32132c0636fc0a3537ba2d",
+      "stableId": "el-shaddoll-fusion"
+    },
+    {
+      "contentHash": "e3cd179b3b41db01a4cc35ecbc89c9cce6bcced0179dfd6e5e97e8d11706196d",
+      "files": {
+        "image": "5437ca794021d1ed9d530f558d10357f3cb994a02a713eb7459e1264f140166d"
+      },
+      "name": "El Shaddoll - Grysta",
+      "output": "card el-shaddoll-grysta",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - grysta",
+      "sourceHash": "c6e0a5061364d59629dbacddc744d214bf3846bcedbcb1415618308f6fc60ed1",
+      "stableId": "el-shaddoll-grysta"
+    },
+    {
+      "contentHash": "592c0bea8b273a1d085978d79624a1f14a0a40347561049675240990c9ae7b78",
+      "files": {
+        "image": "f5bd058ffc6c1c84da148973bd85c04f1a98353c17dbd3ba54fe4985d83bc5e5"
+      },
+      "name": "El Shaddoll - Shekhinaga",
+      "output": "card el-shaddoll-shekhinaga",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - shekhinaga",
+      "sourceHash": "e59971698fd62b79dcc3caa50dd46bed10fe39319430580db0b70d111244ed9d",
+      "stableId": "el-shaddoll-shekhinaga"
+    },
+    {
+      "contentHash": "3faadc5a7f61a900dd28fe264a750e34c09d4d5f7ed7029f0c636cf23ce942c2",
+      "files": {
+        "image": "f3f18df5c290aaa70bb56d455d4bad2e7ee53f742ad6e43c56926007556e264c"
+      },
+      "name": "El Shaddoll - Wendigo",
+      "output": "card el-shaddoll-wendigo",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - wendigo",
+      "sourceHash": "82251f39507118981505dd2cfad93b23e72abfc90cea5dd73aa86a261c5008d5",
+      "stableId": "el-shaddoll-wendigo"
+    },
+    {
+      "contentHash": "197d97c077b1c48e71c32c9a7a5d171212c1345e733aba9f8a3c3e7b7c71a3cc",
+      "files": {
+        "image": "c78fa371a8598bf2e3676d9e7c3bdd477355a74d8e6429986dbabae7c97fbd7d"
+      },
+      "name": "El Shaddoll - Winda",
+      "output": "card el-shaddoll-winda",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - winda",
+      "sourceHash": "594b955a7de8ea1be2fb70431b35a0930fb71713abd40b5132c35b8879c0515f",
+      "stableId": "el-shaddoll-winda"
+    },
+    {
+      "contentHash": "61f00859f8a6940d5b07158bceb52015da3fe648ce35c1d1f91b241e0dfe1999",
       "files": {
         "image": "ea13052e7a3be172d906f154051898a3d1ff93f76dd7f701e6c4af424be890d3"
       },
       "name": "Evilswarm Exciton Knight",
       "output": "card evilswarm-exciton-knight",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card evilswarm exciton knight",
-      "sourceHash": "2b487fb61f41ed00743057d7453f30860a3035fe515dd6384cbfd999cf37cb29",
+      "sourceHash": "a8ad7da0717455d82633edbb6422963e8cc25d2c08bf807073fcd5a0c5f60db6",
       "stableId": "evilswarm-exciton-knight"
     },
     {
@@ -273,19 +372,30 @@
       "name": "Foolish Burial",
       "output": "card foolish-burial",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card foolish burial",
-      "sourceHash": "8d3e38db8867b5bec6356db6cbb699e48597c43ea09e628285edeee9beba1372",
+      "sourceHash": "7b0a32d202ec4cbc44ff19c92843ea55044ff91b5abfc216ab696f5266748a99",
       "stableId": "foolish-burial"
     },
     {
-      "contentHash": "d031204c171315714cadc8994bdd263279c558fdd655ce7d6fb7f5875bc12935",
+      "contentHash": "19f5366e2d71502b5558e61f26e407c52d6405aeacd9f29054235e43099c1f76",
       "files": {
         "image": "0aaec9d72dd1f2b5657236908de6a07991b21302da5f5a9641b79383503dcc33"
       },
       "name": "Gagaga Cowboy",
       "output": "card gagaga-cowboy",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card gagaga cowboy",
-      "sourceHash": "96089058ca916c7d52e5b04609a8e00a62b9b4e349d73b4a3a3139f0b1c59ba7",
+      "sourceHash": "47d8c85483f79fba1d81a9c2363086c21b1c7ee00b62e67e737abd1a9e50be4e",
       "stableId": "gagaga-cowboy"
+    },
+    {
+      "contentHash": "cc4cc2cac634a8301e17bad71bafa415885e5d889b9a7aa6b44559accebf6cc1",
+      "files": {
+        "image": "d2d5bb4572815b1dad9904b24758cd54fb5a9eb9635b5c12e5424004332bada0"
+      },
+      "name": "Hel Shaddoll - Hollow",
+      "output": "card hel-shaddoll-hollow",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card hel shaddoll - hollow",
+      "sourceHash": "2033319fa6bc72bba75fc546d14b5dcafde976bdf39abb78a4dbec6413080df9",
+      "stableId": "hel-shaddoll-hollow"
     },
     {
       "contentHash": "dc985d18397abb9818297cc09fc8216cf8bf71f16cb408462917a702ed328a46",
@@ -295,7 +405,7 @@
       "name": "Herald of the Arc Light",
       "output": "card herald-of-the-arc-light",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card herald of the arc light",
-      "sourceHash": "78656d3af99d4452e52d73bdf73dbc4236b8e49f10a41abe8cabdf9f30565421",
+      "sourceHash": "130269ade539dd98c023639fae282cde5eb25cf00a43ff6a4c2992c6a46f2b86",
       "stableId": "herald-of-the-arc-light"
     },
     {
@@ -306,18 +416,18 @@
       "name": "Karma Cut",
       "output": "card karma-cut",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card karma cut",
-      "sourceHash": "eef8d5a2d88de50306c09aebd44431e421a0b17c7aea2093a11292c4f8dcf4db",
+      "sourceHash": "de7a79295540ea01688f29d9119622ec8abf1bb4e323e2839eb10e54abd90d43",
       "stableId": "karma-cut"
     },
     {
-      "contentHash": "c14a01e521d82f6913247eba9a26189512b1851b869e65a88eaa01afe1daac4c",
+      "contentHash": "dd6afb23317ba69628adf550ffeb03c05bc30c1dbb0a8133167d2cf56be7c5e4",
       "files": {
         "image": "da50c2c217a5ed79972011179ef793fbf7689e04861a856a136268e8cfd4c421"
       },
       "name": "Leviair the Sea Dragon",
       "output": "card leviair-the-sea-dragon",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card leviair the sea dragon",
-      "sourceHash": "9d32001aa7e9c456ae44be4594443c52fef26eb7a611ea09ea542d50c37c2245",
+      "sourceHash": "f124e7882883c9a27c8ecf8fb1ab0d48e4cc7fefeb0fc3604098c783655c8bfb",
       "stableId": "leviair-the-sea-dragon"
     },
     {
@@ -328,183 +438,194 @@
       "name": "Manju of the Ten Thousand Hands",
       "output": "card manju-of-the-ten-thousand-hands",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card manju of the ten thousand hands",
-      "sourceHash": "9f0efdd9803f66f9c46532216662b597bc94e20e6135542490ba4beec149caba",
+      "sourceHash": "575ba783a0a9b0e42cd8d0b18090b6f963cbd1e2ab1ebe20761a4a1fa11d93a8",
       "stableId": "manju-of-the-ten-thousand-hands"
     },
     {
-      "contentHash": "5428a19cdfd1e277e2dc8b4896b6833d960ebe06c3b2b5f7bd60681e72fd2ff7",
+      "contentHash": "97336d4543e8307ac75156b5a069ece39f9cf61751555fa67afa496ed2a44db4",
       "files": {
         "image": "7e865bc202516b07c585e40ff0c390e6a9a6f7da380911a8f2a40f4c21a96d75"
       },
       "name": "Maxx \u201cC\u201d",
       "output": "card maxx-c",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card maxx c",
-      "sourceHash": "f1d428ff723c29a7682dae32fc5bdb3fa67df3a4575fccb20ddfce433ae515dd",
+      "sourceHash": "d163583cbb45f2c86f4339eda27fcccfc2f1e2c080cd2b5d2abee3f9a1ec9a9b",
       "stableId": "maxx-c"
     },
     {
-      "contentHash": "1b881748edd1c60597b3282fa0ad80c0b41aa9f5a353d05b6ed1579d162a72dd",
+      "contentHash": "ebf09fa0fd307ab6416090a115d9945859d9000573635959bc1947dec266b0f4",
+      "files": {
+        "image": "2a27b64034d473e6946bcea85befeadfe81ff37832ee71414824df76d733eaa1"
+      },
+      "name": "Nael Shaddoll - Ariel",
+      "output": "card nael-shaddoll-ariel",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nael shaddoll - ariel",
+      "sourceHash": "bcb2701cb5c5d384129deef52ca0acd153e587a7bd64269254f1c31dbcab0e7b",
+      "stableId": "nael-shaddoll-ariel"
+    },
+    {
+      "contentHash": "0232796425b621cee04c8d2016e36d0c49bb77830571efdecc1de7f87223cb6b",
       "files": {
         "image": "644da7b7a3e34be23333c43c8144abf79f27ac92ee741caa9a794063461019c0"
       },
       "name": "Nekroz - Brionac",
       "output": "card nekroz-brionac",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - brionac",
-      "sourceHash": "fd3f77ae80fa9350575154b1c763a2321d58d7c99d735c0e82f68c6ea6fb8011",
+      "sourceHash": "3c44ba129b06c1a99f37475f0a4d81091a668b4eedd290b070b9a5755c26b0c7",
       "stableId": "nekroz-brionac"
     },
     {
-      "contentHash": "319172130a20891c1dddb70758da9981162aaba588d34f368ac971fa40f89ba3",
+      "contentHash": "6bca2029dec5a14e3846f03f08595a72b872888952ab34e6ea5ddd421ee8469f",
       "files": {
         "image": "c60067d1243b42cf119f6a32fca70b637e431e9111f8803baf3dd4593e8cfa34"
       },
       "name": "Nekroz - Catastor",
       "output": "card nekroz-catastor",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - catastor",
-      "sourceHash": "25d34e0b0ee8c9b3f44d3349064ede097d9afd76d12c871268944a4b47448982",
+      "sourceHash": "c0ebd3b745468026aa6ead148fdb7bdb15536e3f21bf843fc228f1e5c2b94469",
       "stableId": "nekroz-catastor"
     },
     {
-      "contentHash": "0551d8a8d4bc6df54ae03429dc454d31a72441d097f164305923cf5e4bf931e7",
+      "contentHash": "c2feb54505667fcbb52b4cb45574718cc6ad19cb526924f28c30a87b423ea37c",
       "files": {
         "image": "f387aad074d9c7b48b5b3f3b0addb0b49090e1161f56e7d302baa125c1bbdfa6"
       },
       "name": "Nekroz - Clausolas",
       "output": "card nekroz-clausolas",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - clausolas",
-      "sourceHash": "e37fb43ac8320c4348642b78f09efe2a8f3ef59e0b87b6e2f94033d36db02720",
+      "sourceHash": "8b19861d0b5a3ac2d8700e16d42f027a074323f10ab149ee1eca876a265dfa2a",
       "stableId": "nekroz-clausolas"
     },
     {
-      "contentHash": "228b06e3c463827aba97eb919f2523598f1292c9bc8516521e1b95574877ef36",
+      "contentHash": "1c4e764c0a6cf74cbd5013215956160d08f13f8c1e960d1c2f4f8cf089824d4e",
       "files": {
         "image": "eb5b523fc1655da9be80236c6e091a5cc8589d5f784947f8e9dad24a4d6de1a1"
       },
       "name": "Nekroz - Cycle",
       "output": "card nekroz-cycle",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - cycle",
-      "sourceHash": "56c798aae9d67eb32274ec03fe21bb7dd43fd8cef42512285673c3cb5d3e051d",
+      "sourceHash": "bf1d6b1b7adca34fdf250b2965e87868bc26f5ad681a4359a9366eea7e1cc5b9",
       "stableId": "nekroz-cycle"
     },
     {
-      "contentHash": "3cf009a4b2368f4ad7cc19756f79d0267b04101a20e3b84eb108e9d7cbb867b1",
+      "contentHash": "3cc126633b7e2b12bd75055586e080cc798aba0a896fae6489b3779c0a7749ac",
       "files": {
         "image": "63c4b53fb1c88bccb0fdc669bb556775ae70a4ae4a526d91a00b0cf5aaaaa3fe"
       },
       "name": "Nekroz - Dance Princess",
       "output": "card nekroz-dance-princess",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - dance princess",
-      "sourceHash": "1125bdcbc9ff57b6bda33aecaaece93b0e07c3b78e2664013939e7ab00020f9f",
+      "sourceHash": "5bdfa8083811eeaa6e2c058d45169486e7182b05fa3be793d6a1a6482fa7e434",
       "stableId": "nekroz-dance-princess"
     },
     {
-      "contentHash": "373c6e828ee73df892015f1d1a18b4e03a702ff26fe98bd4ce9b8369c4c78092",
+      "contentHash": "338e5a07c46612ba00b626fe098c799f818bfcf87882c43b1260a8669c1360f1",
       "files": {
         "image": "3e99ad69252d50939ec5ae799654b8048bdd8db341cc7d9c973a9f218fcbcfc5"
       },
       "name": "Nekroz - Decisive Armor",
       "output": "card nekroz-decisive-armor",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - decisive armor",
-      "sourceHash": "313a017d49b4b655d51ce9fe415a0e7da95b1462f0ccbd0918a88ecdbb8b7d05",
+      "sourceHash": "94299cd3a035d693bbd949207083c744342a7a4d729c51a3413a853083996330",
       "stableId": "nekroz-decisive-armor"
     },
     {
-      "contentHash": "04a6ff4caa76852729f240e0fce124dfe3266552168aa33a9ef27ae81b0697c3",
+      "contentHash": "b6971f1c6b3294527159ec75b14da8a6259d15c0632f7ad3b4d8b37df0f3b2c6",
       "files": {
         "image": "f347c0faffc05290e2983294e7bd08c26fea6c544e6f5d9f4c8a726c64d6f0ce"
       },
       "name": "Nekroz - Exa",
       "output": "card nekroz-exa",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - exa",
-      "sourceHash": "4c75c64a778a63fff34e6bbb84d229ccfb10cbb6a8f0dc958c30e5b166062f10",
+      "sourceHash": "ec3ffb8e3d296e24579702bff1ce7c573754ee0f99d3d4ce073d22c993697b06",
       "stableId": "nekroz-exa"
     },
     {
-      "contentHash": "33f322a8c9f52cacc8bcf064df1fe9e06ee12b51a466000dd39c11c7b2f40da4",
+      "contentHash": "151402f05010f26e3bf813ee0c3724322a6497fb2b76b24d3ad587adf6712199",
       "files": {
         "image": "9fd95e96e2d51a25f06d68c8bd2f4907763c92db3bad542af82e59d421830eec"
       },
       "name": "Nekroz - Great Sorcerer",
       "output": "card nekroz-great-sorcerer",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - great sorcerer",
-      "sourceHash": "a220a4171d89c040a2959c339a5cec17c637afcae54213f1cbb2d41dd62e3fcd",
+      "sourceHash": "62961b591e1acdb67f7ea18494c7dfe5af8281e9d2ef54742580d0193cde14db",
       "stableId": "nekroz-great-sorcerer"
     },
     {
-      "contentHash": "e577275fdfe72438ccc983d4030f30f796da30de111874184816d85603f94b79",
+      "contentHash": "a76cbb33f343465fe4ffafc5264190182ad506ebfa376d057563bd1ed6b37a77",
       "files": {
         "image": "6d4260f2ed3357de5be7b4cd987dadd44d10e00a80261fc094da96dfb2df7208"
       },
       "name": "Nekroz - Gungnir",
       "output": "card nekroz-gungnir",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - gungnir",
-      "sourceHash": "1fc14411546875f9ae2d3cd37f60578e2f03bb07894e4e244c350e65192be93a",
+      "sourceHash": "0f72d59350410eadd7154790d5d57624adaef47c9273f0eecfd2dbcad9061a51",
       "stableId": "nekroz-gungnir"
     },
     {
-      "contentHash": "8e83d79039f982d57e82c4713e348c9aaa0a57bf3b536581be530c02642fdd11",
+      "contentHash": "bb64bef6e0683d1e210cfdad3bcf2cf0e441f21406cdddd68cd0af6cb799f01d",
       "files": {
         "image": "e531874776902bb6452d17612742046b260d4c9f3bccfe60c18b83cb1236d043"
       },
       "name": "Nekroz - Kaleidoscope",
       "output": "card nekroz-kaleidoscope",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - kaleidoscope",
-      "sourceHash": "0b33f9d0c1c1d913556d22fe12e9c172c2917e240496eddeec9b53e6258ca2b6",
+      "sourceHash": "15fd1f03a7defd04b6d5a9cab1ba6a15285850a62d4f5c28eab092be2b422e5e",
       "stableId": "nekroz-kaleidoscope"
     },
     {
-      "contentHash": "e82f81a59d1474fef96ae8240461e98dca99fb5163ad61bb631b24db1dbcd3fb",
+      "contentHash": "afc95dab56e9a295bf695911dfff0ac4b788ed8dc381cbcca6158c326852da06",
       "files": {
         "image": "ae3e8d9e729382e8cd39752bf96373553aca8a1ed69074cb596b8eabc2eda2b6"
       },
       "name": "Nekroz - Mirror",
       "output": "card nekroz-mirror",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - mirror",
-      "sourceHash": "1046d5d6f7e9ce531447e29b9e5b6034a70172e66968beb0d60aaee5c419ab05",
+      "sourceHash": "aa12d5f8355c95ae54c2f09938a7a366618b2aedbb651161ae50467b9924babf",
       "stableId": "nekroz-mirror"
     },
     {
-      "contentHash": "8c6960f1f9ef1a4c3f92d7a3cb56f4c81b2d19700ef9a9a2c01353b78e7c9225",
+      "contentHash": "2600961fff6556f9794b142197c0a2bb3baeacff3eb92fc365bf719e8446b2db",
       "files": {
         "image": "b8a7c55f451553e0699947d192ff5b8d897d4ba0254dc1366345a414f98120b8"
       },
       "name": "Nekroz - Shurit",
       "output": "card nekroz-shurit",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - shurit",
-      "sourceHash": "f139304a3672da72896d55d8b157dc559b5833b20bd23299438694fc2b57419e",
+      "sourceHash": "14e4ba2e5afe424880f86356c738256aeb55e940ffc9cc3a9ded78dae4b35029",
       "stableId": "nekroz-shurit"
     },
     {
-      "contentHash": "d3cab24621018d15e96a929e7ef638339619ec51a64cbe9bbcba8e17a20f8085",
+      "contentHash": "dbaa3ee1004cb5da91854d8e6d2cad4d7a65d733a62a54a2f3d22d815bac3d7e",
       "files": {
         "image": "3ca0d78dfe365560848b530fac51e405afa13b91fa1659893b9aa71343d81a21"
       },
       "name": "Nekroz - Trishula",
       "output": "card nekroz-trishula",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - trishula",
-      "sourceHash": "31e07adcca2167c7bb4f852a721daee77ba07914068af9f70e58a12df2e0eb31",
+      "sourceHash": "2c78cab8cc7afff59672b8ed84a929858f4a64084644759a45a2b26a7bee2ee1",
       "stableId": "nekroz-trishula"
     },
     {
-      "contentHash": "3a02496d1f36cc090c81fdd60b3a1f6f48346c1b9dbd8dcce42ba8a0273f7c92",
+      "contentHash": "154736cdce8d75d8537462b26622273f00defa56efbc028f25cbfe205cf9ac08",
       "files": {
         "image": "b119ac1b71feae88b21917a896ed33406627ad0598b3961b30cd0dc605e0d8d8"
       },
       "name": "Nekroz - Unicore",
       "output": "card nekroz-unicore",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - unicore",
-      "sourceHash": "af782e180f2d5c94f2bdc22f9faf5c410eccb471ac249f054711747b81d273be",
+      "sourceHash": "e0540f9d180dce7f3ab7cb81555225d8870bfbaeef84707edf9fe1dd93f401ae",
       "stableId": "nekroz-unicore"
     },
     {
-      "contentHash": "eff8d62b320e14025d1bcd919edd56760e69082b8edc4c5cc8636daad844105e",
+      "contentHash": "46de87314aa11b299fd587ce869faec4927e72830e998e094232fdccfc07f683",
       "files": {
         "image": "11e748dd94f55b9d6b10125862c226c4be956f73dca9aa4736b0e10e168a7230"
       },
       "name": "Nekroz - Valkyrus",
       "output": "card nekroz-valkyrus",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card nekroz - valkyrus",
-      "sourceHash": "1ff4242429c8929143d49c935b6fdf4f851aaae170311774aa75e96daae40bb8",
+      "sourceHash": "4590ae3874a09958fd725c3bfb35491bf4221ff6217bdf9d486f03731735bec2",
       "stableId": "nekroz-valkyrus"
     },
     {
@@ -515,19 +636,63 @@
       "name": "Phoenix Wing Wind Blast",
       "output": "card phoenix-wing-wind-blast",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card phoenix wing wind blast",
-      "sourceHash": "136198c90257bd8d7e3263a28988465555a61268e747eb0eeef494095a96a735",
+      "sourceHash": "ee39ade655bf538167a12537b0305ea58f9a4853ffbd2fae809f97ed550565fa",
       "stableId": "phoenix-wing-wind-blast"
     },
     {
-      "contentHash": "c39e60a9326a3c701a81e05d58ae8e2e4dfbc2c84c39425bd4d2d1173c066276",
+      "contentHash": "b4e61c5bc20e320fe3d76c17f40e850dea8d2b36eef465ad9526fce587ea4dba",
       "files": {
         "image": "5f0192e2776117df0c45d6d56f302985dd0fba0cbf66521b93d81c9f1ccf57a4"
       },
       "name": "Preparation of Rites",
       "output": "card preparation-of-rites",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card preparation of rites",
-      "sourceHash": "c7c21e8dd60d04fb8516ca7d1b8e2795cce6bae5e73659146f659c7a65fd23c9",
+      "sourceHash": "d81c1e13b7e35a549e8cf847a108fd33e3836d2f5f8fcfad2e61e9b5a40639ae",
       "stableId": "preparation-of-rites"
+    },
+    {
+      "contentHash": "10598f1c7cd86118aceb61b4273a8fb2c24f66ce2acf0bfc38c84908cbd44829",
+      "files": {
+        "image": "3cdfc5a179aa8de25f4440f4f94c4e4f2aec3afab51588899d85b22bf598a8fb"
+      },
+      "name": "Puru Shaddoll - Aeon",
+      "output": "card puru-shaddoll-aeon",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card puru shaddoll - aeon",
+      "sourceHash": "17246495a81d1f26a1a3e1641e14a533b7e0955c853b569973e6c1908ae7fdaf",
+      "stableId": "puru-shaddoll-aeon"
+    },
+    {
+      "contentHash": "4f42d2277a256c422dd58bce75f7981b7c22a8a10608a923c66424185bfcbc4c",
+      "files": {
+        "image": "a95bc24d598fde86bf316688b9c0a5015a134967b5f04ccf47eb0d3e7aace6a1"
+      },
+      "name": "Qad Shaddoll - Keios",
+      "output": "card qad-shaddoll-keios",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card qad shaddoll - keios",
+      "sourceHash": "d9b0e2c736d33a2be7f921d6b0c65a1bd1a177ecc68e5606012870e4cf2ee148",
+      "stableId": "qad-shaddoll-keios"
+    },
+    {
+      "contentHash": "81a234a1b183d418624859b9fea0eeef51cb85f6d22ae0de936ec6e2717ae47f",
+      "files": {
+        "image": "57735e118bf28957af8f39a86372d93d1cb82528eb0ca2e8633e35c2489e50aa"
+      },
+      "name": "Ree Shaddoll - Wendi",
+      "output": "card ree-shaddoll-wendi",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card ree shaddoll - wendi",
+      "sourceHash": "474ce5af7723be2285614ee2313fcf5ab89f4626d7d271c0ba0d03c92c1da8e2",
+      "stableId": "ree-shaddoll-wendi"
+    },
+    {
+      "contentHash": "fef5d0270f895d006c78c5cd71611276882e8b516e5dc76a08202b5668e0d248",
+      "files": {
+        "image": "819d1e94ba19eef71ee5682a51aa2652e5ad46f7926a9f8cf7025018639b138d"
+      },
+      "name": "Resh Shaddoll - Incarnation",
+      "output": "card resh-shaddoll-incarnation",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card resh shaddoll - incarnation",
+      "sourceHash": "6c8656d98677d75ce000312bd7680ffa0bf67e5f158aa9045c394b48f31dba50",
+      "stableId": "resh-shaddoll-incarnation"
     },
     {
       "contentHash": "b54668104e9eee7a253cbadce435bf93869f5ba2eae52512d3c1a8926ae01c3e",
@@ -537,51 +702,161 @@
       "name": "Senju of the Thousand Hands",
       "output": "card senju-of-the-thousand-hands",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card senju of the thousand hands",
-      "sourceHash": "4395bc5afa4fe554afafae74b3d13371d50002cbfc3f50fbaef6425ea96dffff",
+      "sourceHash": "675aa95a8e85793a22b60f23e81ea202af0ee4807def3769d64775b12aed79f1",
       "stableId": "senju-of-the-thousand-hands"
     },
     {
-      "contentHash": "5abde0507a08be90547d6144a96f9925bff404494fdaab58eec081eb172e45e9",
+      "contentHash": "9a66ff6691743e08683d5cd471eaf60b70b27bbc32fcfcf24bbf6344b8280506",
+      "files": {
+        "image": "03bb507a54ac1a4cb308191cea53a66c9c806a91bd11a639fffb45a8998437d4"
+      },
+      "name": "Shaddoll - Beast",
+      "output": "card shaddoll-beast",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - beast",
+      "sourceHash": "f9740f2f06692794c6df060aeb50e50366c60e85fc63be95e8f56f8de118fa35",
+      "stableId": "shaddoll-beast"
+    },
+    {
+      "contentHash": "0cbc2cf6ac8092c9fcb828716d00a7c061d101d3967e58a5f7b922353b024a3b",
+      "files": {
+        "image": "bd6c758c30f558eef9430c5337a057cb46ff0ad4eba15ce239aadbf24b120df2"
+      },
+      "name": "Shaddoll - Core",
+      "output": "card shaddoll-core",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - core",
+      "sourceHash": "f021cc60591829d724d1c3a388ceb17a205f7bfa5857f58f7f4894fac61ed403",
+      "stableId": "shaddoll-core"
+    },
+    {
+      "contentHash": "ae17c7999814b3ce366e7105eb3bacd889b3da243b457a7e584423812e4cd77d",
+      "files": {
+        "image": "58cfa3687ae3f81366046b4b5684ffec30baccd410bf55c31f5007a7d5119fe1"
+      },
+      "name": "Shaddoll - Dragon",
+      "output": "card shaddoll-dragon",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - dragon",
+      "sourceHash": "0f80a6d6ad1843f22c74b0f858351a4baf6e81c4dc847c2ac1a7993cfd9da2a3",
+      "stableId": "shaddoll-dragon"
+    },
+    {
+      "contentHash": "a03ea4afcf237b2847dad3fc209e5d6175d8cc708b97352c743662d66508803b",
+      "files": {
+        "image": "477c08bb7784e4e69246ad135d236db1b34bb2fea77ccbac564f4fa043e778e3"
+      },
+      "name": "Shaddoll - Falco",
+      "output": "card shaddoll-falco",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - falco",
+      "sourceHash": "51d2ae1c845a5d0599155db3f054588736a9722fb1a9f8b29c163b7f75434168",
+      "stableId": "shaddoll-falco"
+    },
+    {
+      "contentHash": "166181936d9e7e2f01e4412b605cb3b00c8e73e9ce2ae63d840fc45e0c2ce1dc",
+      "files": {
+        "image": "05c1d00f82833bd8c6a8493e90587dc51e5e4b8ebd4759a71a5b6da0a0cb6479"
+      },
+      "name": "Shaddoll - Fusion",
+      "output": "card shaddoll-fusion",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - fusion",
+      "sourceHash": "83ba15559f89764c833ad99533f810db42779904e215f8cefe671b4db996f9b9",
+      "stableId": "shaddoll-fusion"
+    },
+    {
+      "contentHash": "fc593bc5b65de13194325346fda88b1768e56b896d67f4dfe559fe32bea50e89",
+      "files": {
+        "image": "c45ce0e62b384b77557cd8949ab6d2d57ea76ff9cfed49123489c020355164e2"
+      },
+      "name": "Shaddoll - Hedgehog",
+      "output": "card shaddoll-hedgehog",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - hedgehog",
+      "sourceHash": "43672a0f56498c0dc29b0490720d6540ebd949201a293ddab375d30ae624b6f0",
+      "stableId": "shaddoll-hedgehog"
+    },
+    {
+      "contentHash": "e498e8df50ec1e434ad4637fb3b3eada62d4ae4d19c1b43981f55b4d158ab8c8",
+      "files": {
+        "image": "7c51433e96bf5a248e048e0ee74ec1d0830619fdda39fee66e68317a43897cfd"
+      },
+      "name": "Shaddoll - Hound",
+      "output": "card shaddoll-hound",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - hound",
+      "sourceHash": "86be0da3ef119cbbd1c3b225f79140d2b851ff31352258487fc658546ba3adac",
+      "stableId": "shaddoll-hound"
+    },
+    {
+      "contentHash": "8c311be2522e0e0b057d9d786f1b580b2033ed3656143a53b722e68472614d16",
+      "files": {
+        "image": "ecf7dbc5389fec081c8402f74fae4bd2352e796bbcdcc640f801a52c4b706c9c"
+      },
+      "name": "Shaddoll - Schism",
+      "output": "card shaddoll-schism",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - schism",
+      "sourceHash": "8bb5c34847610c478f94bb8c1138709a1a992c369c86640e6d8c628e0c5a0b62",
+      "stableId": "shaddoll-schism"
+    },
+    {
+      "contentHash": "72650e42898cc5256902850e1e2f8abbd330c6c2d0441ea1a815e93fa155579a",
+      "files": {
+        "image": "e45407a42580657a1d264aef006dc487ebc5244f8b460e92b4d4b90c6193c15c"
+      },
+      "name": "Shaddoll - Squamata",
+      "output": "card shaddoll-squamata",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - squamata",
+      "sourceHash": "287b1b8b2320c5c32d653966a0f4ac0b282b76e573207e2d47a43ee9a0c08784",
+      "stableId": "shaddoll-squamata"
+    },
+    {
+      "contentHash": "ca4c08a1e767f822846dad0b03dc3f5511880df64ec89b9f22f60e8d3e86f4fe",
       "files": {
         "image": "8cc1e8ed33495cb244456058214a3c9d10ec85f4e0a04af6d6739127bb2ce6ce"
       },
       "name": "Silent Honor ARK",
       "output": "card silent-honor-ark",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card silent honor ark",
-      "sourceHash": "0ae07f9e3888ff58763614ea45d71f9d651c69c3759fd024b35888441fb7356b",
+      "sourceHash": "25775f5c7f0e9956840df28f8009b8a1c2da14e642e1660c76b47ecb2302f68e",
       "stableId": "silent-honor-ark"
     },
     {
-      "contentHash": "45dd225b7b54481395c69468e132cfa175e938a52605dcc5d9bbbf9e5f0dd230",
+      "contentHash": "829a1d0c1211cec891fe5562326ed58e413621616de2a489f6236f22433d700a",
+      "files": {
+        "image": "6d4cd19967648244f3c69f5a29685953b2d53766cc128c3d8e48c6732d5bab17"
+      },
+      "name": "Sinister Shadow Games",
+      "output": "card sinister-shadow-games",
+      "source": "01_YGO_Legend_of_the_Alpha.mse-set/card sinister shadow games",
+      "sourceHash": "f4771ef1839207a4d0412f231b3dfccf669af378e3681f8d781aa13a8df2499b",
+      "stableId": "sinister-shadow-games"
+    },
+    {
+      "contentHash": "d90d7f8fa97ddfcf48e3d29e929e0ffd0598229da9b8acb70abaf0f51cfb7da5",
       "files": {
         "image": "49dff78c2092ff18cff6e2fa5847813147c27d33a106edc08e4a012cb7cfac03"
       },
       "name": "Stealth Kragen",
       "output": "card stealth-kragen",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card stealth kragen",
-      "sourceHash": "b6dfb2b139f170ea31c409fa44ac6d9545b638e54e63e7281670535bcfcd1db4",
+      "sourceHash": "b99bb8ff87a8e91ba4983268ff1bf906be78c224c37a30ad7ff6b0d4f982c192",
       "stableId": "stealth-kragen"
     },
     {
-      "contentHash": "96c2d3b9fcb09926d7541d54053ce5b126924eb22eb22913a444af8c5236cfd0",
+      "contentHash": "ef445521c78eb3ff68bcfe9abd44c40b2e6c77b8153e76f3ab40d316c2ed71cb",
       "files": {
         "image": "7b2c1525784399e4c860a4ad87c1cd5af2a88da0aff67cdafdae2e2d98c43fd9"
       },
       "name": "Tornado Dragon",
       "output": "card tornado-dragon",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card tornado dragon",
-      "sourceHash": "5911ed6700bf0327137e4da6f99624a5944ff718507e94be73f4bb11281390b8",
+      "sourceHash": "d44976b6b0f1e9baf78cf01ac66c4e98387fe45656048fbb92c81d609efff8bb",
       "stableId": "tornado-dragon"
     },
     {
-      "contentHash": "3622f006284465c4ba571c5d369e24d69727e2ea76d542896af271dcb6423553",
+      "contentHash": "24932c4142bd19693de9b43ad6c88b21ac00ad0a1ae220960113f4397ec3ebf5",
       "files": {
         "image": "a0892c1d7fb971021d72675ccf0a7e0ad9f0c4cdb197af483c15323aa3d0be29"
       },
       "name": "Tour Guide From the Underworld",
       "output": "card tour-guide-from-the-underworld",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card tour guide from the underworld",
-      "sourceHash": "2b244d7e445a71c1510649d666e956cdbaa69c2ff6679aa5c7f6a5160e40db4e",
+      "sourceHash": "8061aa53d9afeb29909acfbefa4f62aefe9be22de0af59fcd043b65a56702e82",
       "stableId": "tour-guide-from-the-underworld"
     },
     {
@@ -592,10 +867,10 @@
       "name": "Upstart Goblin",
       "output": "card upstart-goblin",
       "source": "01_YGO_Legend_of_the_Alpha.mse-set/card upstart goblin",
-      "sourceHash": "23e8024f47263ec6d163b4f19057642d8d9056e99c697d679f945643c03806ac",
+      "sourceHash": "c26ddcc9cf6e6e8669e1189c4e78b62d03bfaaebb9485df5240b04caa7b42012",
       "stableId": "upstart-goblin"
     }
   ],
   "schemaVersion": 1,
-  "unionHash": "7e5e69733fb9dd2acd05719f96dc0a57bbabfd405a8ba9435096b4dc33c2848e"
+  "unionHash": "41f9642da3964aa5cd9c49294d144f48462d5467bfe58dc9ca41026c7ae33057"
 }

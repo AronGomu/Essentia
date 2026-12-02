@@ -1,12 +1,12 @@
 {
   "schemaVersion": 3,
   "project": "LOTA-0001-Alpha_0.1_all_cards.mse-set",
-  "exportedAt": "2026-08-14T11:22:34.560068Z",
+  "exportedAt": "2026-12-02T21:16:03.180489Z",
   "mse": {
     "version": "2.0.2",
     "game": "magic",
     "stylesheet": "sevenhalf",
-    "cli": "magicseteditor"
+    "cli": "mse-wine"
   },
   "renderTransform": {
     "id": "transparent-white-corners",
@@ -17,541 +17,791 @@
       "id": "card ash-blossom-and-joyous-spring",
       "name": "Ash Blossom & Joyous Spring",
       "manifestIndex": 0,
-      "sourceHash": "7ac23735724a246b5e0d9d1bf0b316924df1fdc2d417e0cbf14c98f306251e81",
+      "sourceHash": "3b68744bc101fb2195b3b265d82a58b9b2e0e51ee6078ba2d1d5206197577a0e",
       "artworkHash": "8e20cf4e4306e535325873dbad7d2beb0bff36fd5d6694a1bdbdc63bf51c3838",
       "render": "Ash Blossom & Joyous Spring.png",
-      "renderHash": "eccf207786bbe4219d7d0d51465b433985f129d32e53368c4e369724a0018dd2",
-      "renderPixelHash": "4d47bc749e2a33c19784a38973fbf60ed01bd4b0f048534aeab5092443c55690"
+      "renderHash": "34c478904e927cfdeb48205c45b98c02b5c570df35444a4a4cadab20581bfa1a",
+      "renderPixelHash": "e4fb5480fad3f0d0982daad42a697e081c5b8d60535bbee1e4f4ee9554679657"
     },
     {
       "id": "card bagooska",
       "name": "Bagooska",
       "manifestIndex": 1,
-      "sourceHash": "4dddf9167d116bc560917f4444bed6cfe4570242502b6c6cd095bd25515e132c",
+      "sourceHash": "91b6b08be4a93a55fa5e2bee9a09d9f84055f79145c61e14e785445c3a28d086",
       "artworkHash": "bf9abeeb1d7f928aa5d81d2339c272838c2ad82355c722453ff378803412d2d3",
       "render": "Bagooska.png",
-      "renderHash": "94198ee5b943b98b1ebaabf5624d7712a21997ef9ccbb9fae5539922f609dc62",
-      "renderPixelHash": "fa6ffe8759411266651440606ad75ba257b8e91ce4686a58c5eaafc37a781f2b"
+      "renderHash": "2657876d550b74dd856e80404bb49d13941325d52f8b843acf50ccdaf49a0b08",
+      "renderPixelHash": "ba107b132bc1d96d6887e82a262e0e5a6c5edc4533253439d718dd55067ae8f8"
     },
     {
       "id": "card book-of-moon",
       "name": "Book of Moon",
       "manifestIndex": 2,
-      "sourceHash": "236a1315309aaab18a1de100b923dc2048576ed1a810bd1a2855772322685e34",
+      "sourceHash": "265b1d94d26b7e2e5267607caa4da2372f0b9e05b9ca3f2d264378389a519dff",
       "artworkHash": "ef82ab5be315e19c50712217f961e11a9ff629a80120bfc49d5cba810d52a3c1",
       "render": "Book of Moon.png",
-      "renderHash": "0385f9f307136edbe710f91ce5eb352955458f96f5a6f96c417919929dd10018",
-      "renderPixelHash": "2b20957bd07e97021b3d340cba83b034e75b91dc8b344648c2aa13a74f794c6f"
+      "renderHash": "d6ff52d1eb553b1b5b4708cd56a46d61136593c03eb8be04238bf2c3c9a89546",
+      "renderPixelHash": "863ee6680b1eb9059d6cc230ebdb35bffa3907ab2c4cbf5d57775040f3d90718"
     },
     {
       "id": "card burning-abyss-alich",
       "name": "Burning Abyss - Alich",
       "manifestIndex": 3,
-      "sourceHash": "86dc429e9402b3bfe5583399b587aa1edfc1fb027271a45f8ad3b4b2bcd6b0f5",
+      "sourceHash": "9f8950e18edc5a56f24effc5e7ceaa02107b0c94fe974cb2fcbb0a5f235de9c2",
       "artworkHash": "1a61f4cd269d1239fd738abdf3e3819e09de823fb6d419d13b7ce0e2c60d2b1e",
       "render": "Burning Abyss - Alich.png",
-      "renderHash": "37d043db067e1de865aa42e665937a23cab7a3e34e2e4e71e90a15b30cef465a",
-      "renderPixelHash": "5ba03de87d51b41434fd6f8d50f889451235b2614debef4ad76299312db8219e"
+      "renderHash": "30a14f50971155582cac6f6062ed5566d2a568a51d4400e3969d8c79afd98f7f",
+      "renderPixelHash": "c2a94f74aa15731b00f4cecb22453650de47b6f95cf58a4a0a25e1b7a6dd2740"
     },
     {
       "id": "card burning-abyss-barbar",
       "name": "Burning Abyss - Barbar",
       "manifestIndex": 4,
-      "sourceHash": "a460b30a8f54ba3701671f796481b45193f9f7b0848471b06ac32fba5bf523b7",
+      "sourceHash": "d7824d94283c005aff10e04dd14bcff9f2044874ff70c8ab8c518e390384ebb9",
       "artworkHash": "f28296f0f59d3fbf9c4ee5b45b64bec1b05e89112fd7e718250d7f5e1be0f34b",
       "render": "Burning Abyss - Barbar.png",
-      "renderHash": "9e2c8b5a30beb07b0460cd7e7b6835c937003eec5b075b6586ebdbd3a1d8c97d",
-      "renderPixelHash": "dd8751cc9c5b5481ea0c34cca29d167c7bdd46efc07ed6729ba18c803c8536a0"
+      "renderHash": "5a1cbb42462a19cf658356bdb1d2d15041a0881d700d9647d0487a50c8b6a46e",
+      "renderPixelHash": "54d3409ddbfd0dccd03ca81f633eedc0e2ea96599f716e7ec255152831356edb"
     },
     {
       "id": "card burning-abyss-cagna",
       "name": "Burning Abyss - Cagna",
       "manifestIndex": 5,
-      "sourceHash": "c6cf311e0a1bae0635f9dbb057152aa78c4fc2a5b6188491ca94c18811dd4a5f",
+      "sourceHash": "2eaa71a292808ce5237619b24c0bf9bb9caaf475ce852b9ebda63b8c977b04b2",
       "artworkHash": "95d467a8ac7a9a27209fec7e558804420d776c566a79644ce974a03d9ebb048f",
       "render": "Burning Abyss - Cagna.png",
-      "renderHash": "eae5e07c24314ac6fb59e54feb06fca49a409c03fcfb67759999f7076b6c105f",
-      "renderPixelHash": "7a72664f5d36880458b28a4b705d1847cd9f91f7132771a34621e077d056edfe"
+      "renderHash": "bb8bc09c0e7b7cddce8c93ffc445943f490f52b8f8cfafde57dda3cc518b8fe1",
+      "renderPixelHash": "018d7df8dbc96d4c2110b2b69279ff71a4dd41d5df822d077e413138d9b30932"
     },
     {
       "id": "card burning-abyss-calcab",
       "name": "Burning Abyss - Calcab",
       "manifestIndex": 6,
-      "sourceHash": "bdaafd969dff252232be6a16881ee954629a7191538a1c508094a2baed5d08c5",
+      "sourceHash": "5c203df5ed38e31c05249308ba1e886c485904808431f91c9aa866e62cc7b73f",
       "artworkHash": "54f02062b2f488b8eb7e16e41408ae57c56bb459c8c1d6bef9ca7148cfc8b1cb",
       "render": "Burning Abyss - Calcab.png",
-      "renderHash": "de2da4f4d5e78b6a48078216ab019c22a8ac370bb9b2923322de8c04810b04dc",
-      "renderPixelHash": "6d1037ecc761f9a4ded1293963c56c608ee8cf1ae0004fdee18b31c4bd4e505f"
+      "renderHash": "9c10addc77b3b53ad0ee67858b619a841170e0bbb53389f016d9d19bb8069d8e",
+      "renderPixelHash": "b2de53f82f6052e2a03c8c3db64d2f5c691aac686f3f995ff5c7f19445adac22"
     },
     {
       "id": "card burning-abyss-cir",
       "name": "Burning Abyss - Cir",
       "manifestIndex": 7,
-      "sourceHash": "c8d394f056a8f58bf72fe0fedb3c521d6128ba8d1510101deb41c16307d91a6c",
+      "sourceHash": "6e624b07f925d3ed3938ead0b5c98bfb03493c1ed1e6eae1c1f2110afd51e033",
       "artworkHash": "8eedec4b29d7fd2a7e9d16d0cbb8eb6d205f4d8b44e05590ab37921516768ef8",
       "render": "Burning Abyss - Cir.png",
-      "renderHash": "9f49ed54214a279ebf07244dee42209b0d83abe0330d414547f335cc1c1f6e2f",
-      "renderPixelHash": "4b3aea36717ebeac2c93dd0148a0c41929a8141c53bbceb9f85762391e10496e"
+      "renderHash": "1eb402b06eef13334da7efeba7b19297572f15dcd7ed37735dc7cca6d8adba3f",
+      "renderPixelHash": "46301b623bb861cb5ffcbf04f5861efad7f879b0d45d8dece80e6ceabe801364"
     },
     {
       "id": "card burning-abyss-dante",
       "name": "Burning Abyss - Dante",
       "manifestIndex": 8,
-      "sourceHash": "59b629dfc2551cf75ada552e5f52902c10652128b2f5873e614874ba3b91b99f",
+      "sourceHash": "f766d27fe69915799387ecea3733f4e6a20d750d6ae41fdceaa2d730578d7af2",
       "artworkHash": "d1f38075bc07f463308735ef5d093d02e86f25e7ac286203d50ff372e9e2e8eb",
       "render": "Burning Abyss - Dante.png",
-      "renderHash": "e206489df899abcc2adc47013aa09a7c2a006ac065ed543f16f7afde9aec5f91",
-      "renderPixelHash": "f27b2d706b2ad63c57840edbcbd38f0a969f16880aa8e2b9e009084d4655fd34"
+      "renderHash": "3977f3ad8acd26c504c4ab013cd68ecda40abce92e1b32a967d59d7c00f06995",
+      "renderPixelHash": "e35e650210b8b6f0885449b5d2bc5fd7a209fc43ae19ac149b9a31c408e3c866"
     },
     {
       "id": "card burning-abyss-draghig",
       "name": "Burning Abyss - Draghig",
       "manifestIndex": 9,
-      "sourceHash": "eeb385c60e6c9be16262ad8fecd70f763926689648388ca72bb020ec59572d4c",
+      "sourceHash": "ef0dad387e7db36601aee51500801aa5f74cafa084274dc5ac4317ca5d8f395b",
       "artworkHash": "26717782650ab36ae1e55c1188c6d088db5af72aea070a655a2b12405ad86c14",
       "render": "Burning Abyss - Draghig.png",
-      "renderHash": "a35056651e5b1d66d514d79e52ac12043fdcc1669f0b2007b0ddc373d4e24a68",
-      "renderPixelHash": "70268481105e1cb4424dc8fd19c04f790db63fb83da2cadc862abc5c5e6e5338"
+      "renderHash": "5e7c69e2772f98825d545136688cf9ef0278ba1836710401743a4e0d8ba7f045",
+      "renderPixelHash": "9a3d96e9271864681ed1a77f46be29633e771cd09c1afa234949ffb332c63fee"
     },
     {
       "id": "card burning-abyss-farfa",
       "name": "Burning Abyss - Farfa",
       "manifestIndex": 10,
-      "sourceHash": "a7d2f29194ffebbd9fee0eb63ee616cdb1faac60514ab2909648adef10fe944a",
+      "sourceHash": "88530cc704a4259cac93c38bc1fd1b8f8a9228b976bc3fcd4ef68b4795bb5bf9",
       "artworkHash": "3e3c314e9ede8ad4b9ac3561b89b1277b9a25f2591b5954cc39a38893d74a81e",
       "render": "Burning Abyss - Farfa.png",
-      "renderHash": "fa65058a91f4a60db3efbbcf6ee544457166c5a4fbd0bb9e8a07879bb4f27545",
-      "renderPixelHash": "940fdcd7c941d0faafd9f6ed12be1ea6b04e02576c0b2a25d79232549ada5c09"
+      "renderHash": "5dc87b65b2eeb12c7cd1bb9376c2210641b04c0b757b7bcecf9124f16af12789",
+      "renderPixelHash": "5bcc6bf0594022d16076a665a147688424172f6cd6c93e37a7985c0c464978f9"
     },
     {
       "id": "card burning-abyss-fire-lake",
       "name": "Burning Abyss - Fire Lake",
       "manifestIndex": 11,
-      "sourceHash": "74870f7060aed1fad95c5205bdfd8a9922b9deac7228b17c80ac3b29cce3a653",
+      "sourceHash": "2b3f4d0a1ec93c23f27b29c311961d044f66685d3e7d022501809f69d05a6d2b",
       "artworkHash": "83bef89426348445b173fa9a2311767dc8fe5ee1d7eb36fac62d6983be92ee2b",
       "render": "Burning Abyss - Fire Lake.png",
-      "renderHash": "602ec540ddda98ca3279660f2e2f475a734c6d6da0529ed96bad0dac3a5b1154",
-      "renderPixelHash": "bc43f593e344e8bae14cfc1882b619adcbfbaee514039e3dc5aac4259720861b"
+      "renderHash": "b9d79af4d5affb317c778e74afe5512e92cc8d046a2df871f8740bb4480374f6",
+      "renderPixelHash": "49bf1b633a341912f0e0accbce935afa08eefbc0968823306c067d27032f55a9"
     },
     {
       "id": "card burning-abyss-graff",
       "name": "Burning Abyss - Graff",
       "manifestIndex": 12,
-      "sourceHash": "97ba71bee532b3590e94b68b28a3f25969fee57e395f5619ae78afadf1dd98c9",
+      "sourceHash": "58ddfd54fbe0b27c5621dea2ad983fb5280ec9b691e22a9060378073f114a023",
       "artworkHash": "30c11d27c2b21e4073aaadbe2b952732836a31ed351012764b50ac00bdba3357",
       "render": "Burning Abyss - Graff.png",
-      "renderHash": "7a6fc71ff3a3c5a7ae91c67e55d50283b2ed2cad31714b1eb0ec15f2f646e27c",
-      "renderPixelHash": "77ea387850f8da9311276af96e148086b6b49595603235b5e6ed42ac991bb846"
+      "renderHash": "3508128b702ff60f0994f49834ab2795c197b7f48844947507773cd803205cae",
+      "renderPixelHash": "789301d1bb93ed1f42896228493fc76c40d957f7126be533bb85d6ffa829a5ac"
     },
     {
       "id": "card burning-abyss-libic",
       "name": "Burning Abyss - Libic",
       "manifestIndex": 13,
-      "sourceHash": "b3c8adc6c1139448269e24b32d4710d1aa1ca76a8e9d52bb8130ea50146cc615",
+      "sourceHash": "3a2b968751c2a9efccf24531cbc6873207bd315c17ca8af47e271c2448d1a840",
       "artworkHash": "9bd8548496f5028c3a14a6f7c17db0e0768760ace7b415cda2e146c4642ae102",
       "render": "Burning Abyss - Libic.png",
-      "renderHash": "22f429ea95c985feeed07f0e500c728ab5c8171c7e13987f1b3de857e743f154",
-      "renderPixelHash": "ab57dc7b515b4abbe309562f1051254401fc4c5c3963a6f24cfbead0b2056280"
+      "renderHash": "805d32366cf395912a3699a08c65e3483abe02945a41af65fb202b5bd4a090b5",
+      "renderPixelHash": "fb150ab8d5feb8f1d9a76444ed1c946f3dbcdc0675f65648264d636b9d933181"
     },
     {
       "id": "card burning-abyss-rubic",
       "name": "Burning Abyss - Rubic",
       "manifestIndex": 14,
-      "sourceHash": "b7a564fd858b6eb9e19a57bac3d5500fa50f32372d2590e5c0dd786c4c409ecb",
+      "sourceHash": "051ae867b561219ebec3ee7d726adf586f94f1fcbe8431191ae1a1c8ca8be074",
       "artworkHash": "0a789a65cf7a5adcd7f934b6677b3a23a07de7d781f17531a2ae4b57a57fa448",
       "render": "Burning Abyss - Rubic.png",
-      "renderHash": "776aa8604f5523a7cb27cec6f29ee8c44706ce07600262a286b0f5b9ccac06d9",
-      "renderPixelHash": "19a24438de4bc89aabf9158d688123bf533edff7dc3bee0469f6dc70c34ef48d"
+      "renderHash": "b8752af21efd87396f768891ff68a9532dc19612e994b6ceccdc73d86a82c326",
+      "renderPixelHash": "a75d05c80fbd7a6c8a268b4ccde46acfd2948cfa47a38fcfdc31146ca6a2fd9f"
     },
     {
       "id": "card burning-abyss-scarm",
       "name": "Burning Abyss - Scarm",
       "manifestIndex": 15,
-      "sourceHash": "ac01bde6047f02fdbae59e77bbfdb7559844d2719d49da778bca22a52572881b",
+      "sourceHash": "92bf97807a419c0d805f89efa7452b5e6712dd01df9ee18bb8e125f2aab73e65",
       "artworkHash": "cd7a8bdbf6fc9e7f4f525d24006cce318beaf53087dfb7ec2a0ce984de67cbca",
       "render": "Burning Abyss - Scarm.png",
-      "renderHash": "d564fdde65b2402389183cabfccf7753ab4db1616f847a539bcb88240e70b273",
-      "renderPixelHash": "85f8cdd1b2dc2e7e52a93afe6fcf1c39926724be28a625bc107fc5479d337bb4"
+      "renderHash": "6ca279e9c9d9491de3ee626e9fc870c0842649cb0fec796c52a18aa53749f83a",
+      "renderPixelHash": "aad7a7e7bee5f2e1105c25c3229caa710737fec398999385ff4dd6b3fb269a95"
     },
     {
       "id": "card burning-abyss-traveler",
       "name": "Burning Abyss - Traveler",
       "manifestIndex": 16,
-      "sourceHash": "d3aa95a807256655e6b33da0f652b3540645aec1dab302adcdbbedcff2d85a55",
+      "sourceHash": "3fba61d31f90fda2b68f971cf3fe6dacfc5ea02588bf21af2dbc3f1bfa03334c",
       "artworkHash": "2fb897ca8e03a5e8b60df3f5a47f5f07888ba49116689442404895c0a8347d25",
       "render": "Burning Abyss - Traveler.png",
-      "renderHash": "86d56493fd461b07376f8c1a35015cab9ea51350f2b11a4269f6b872b4bef5d4",
-      "renderPixelHash": "0d8b334c2a1a249aec56e00529dc264dd15b4558ce92d082b0d5185f7c0372e8"
+      "renderHash": "1e04c7f144fe6a3c1386430bf73a3124cfef27a58e8ed81b26bccb7d51db20d0",
+      "renderPixelHash": "b58a118a3cd80edc1790ede614c69d902c2dc4d7466202a9e4b3714618247eeb"
     },
     {
       "id": "card burning-abyss-virgil",
       "name": "Burning Abyss - Virgil",
       "manifestIndex": 17,
-      "sourceHash": "095fe911b35309c2df3a4926ff6ef57b68c47476cec313ebae6fc68dde056228",
+      "sourceHash": "c155883af34f2666e785b453e487e03a5e583b02ed13612c9d9c6bf1088ece43",
       "artworkHash": "3b5d877685adec394b4b9724e6ce14b3b3db81439a59e9800406c0be63adf53c",
       "render": "Burning Abyss - Virgil.png",
-      "renderHash": "5f507bb6bfa776126338a0bcb9116b640f45930fedd3a435ac9d380a012b3623",
-      "renderPixelHash": "6c7c592dcaa09bef79b946a3d67737280a4967bf88e6d1a3b4564286e0019c9e"
+      "renderHash": "36a28bafabdfc9467eb9c036d3dfcb0cdcb3ab29868096ee15eb03581de588d7",
+      "renderPixelHash": "6370a4310061a41dac79dea5469bb417bdb4c7f1b0178a7622e1a77e3b70b9a7"
+    },
+    {
+      "id": "card curse-of-the-shadow-prison",
+      "name": "Curse of the Shadow Prison",
+      "manifestIndex": 18,
+      "sourceHash": "ed14db7bbbbb70406586ef6e497f29997cd4ac984408a433254823d40764efa5",
+      "artworkHash": "854c5ef346acb0266c516640522ba73e4628b041c73e264ece8db59b77cdf85f",
+      "render": "Curse of the Shadow Prison.png",
+      "renderHash": "7d3de79a48f003307879e58ca50432bac20b207733feaae159e6db3dabc3279c",
+      "renderPixelHash": "bb8d84599972febc0b81719c4e37822cde4ef029c1afd40b04a4563a23b7e888"
     },
     {
       "id": "card d-d-crow",
       "name": "D.D. Crow",
-      "manifestIndex": 18,
-      "sourceHash": "8d886fb2bebc35fbdbb7b115e984748c3cb6c4a0ca59ef4222b9889155e78194",
+      "manifestIndex": 19,
+      "sourceHash": "ab42effd41951a27644cf30c719a7b6141ef9e815ee4418b90c4f3fe3f8b962e",
       "artworkHash": "92f97823fa532ab238ee3b6af6fc1f500b56cfa2eb8998ded1c8c7db55730827",
       "render": "D.D. Crow.png",
-      "renderHash": "b4c9bf40349e7d61bbd317f9d9ff8dea2bde8a9f878b758d3d7fc9bfa277af33",
-      "renderPixelHash": "ef8dd74d39260e67f3654b954f67b0e8656f2dba4a0cfa4f4e7fc2bb198ed201"
+      "renderHash": "2128bbc29841599242b7ea53698098adb1a6bed4c8ae30a44bf81664fef66301",
+      "renderPixelHash": "c0006404595e8989b067c348c10af0473cce1aa1619e851dffe1fbae6058e2cb"
     },
     {
       "id": "card daigusto-emeral",
       "name": "Daigusto Emeral",
-      "manifestIndex": 19,
-      "sourceHash": "0f33c98fffcf6285be4faa8e941462e6cf7f9d9abdef9a6095d7162fbdd23889",
+      "manifestIndex": 20,
+      "sourceHash": "fafebb6b284960e765b884d9a24741e96f849558568a24a386fc64bf72c553e5",
       "artworkHash": "fb05c7ba0a74b3d5042a6f8bf8b80a7fce753e8432f5adba8a32505b43652b2f",
       "render": "Daigusto Emeral.png",
-      "renderHash": "183108efe1ad6db90323a01ef45951b04b73e1bb6c1265d2f73e5f057b20a8cc",
-      "renderPixelHash": "029b1d07c6c381c074f5012071b54b6f3d536b60b2c2376254ae91c6be4806cf"
+      "renderHash": "95cf8d259f89dca5919eef1bb71df5c9e0d354140d83b75813c2621a498b835e",
+      "renderPixelHash": "d1c9a68395323eb3a52c319f3a2132990c13af714658bbb1e93017b2b34b378f"
     },
     {
       "id": "card dark-hole",
       "name": "Dark Hole",
-      "manifestIndex": 20,
-      "sourceHash": "af446d340295621692fcf01a5971a41fef161b373dcc823023557b8aa092888c",
+      "manifestIndex": 21,
+      "sourceHash": "e0a953dba27e71fadd18131bf602fae4123616b406a7563024425945e253f565",
       "artworkHash": "c406cfb78def02549c106ff8d22e64cd518fcffcd7a6f92e6c7a091b4e289cc3",
       "render": "Dark Hole.png",
-      "renderHash": "83b03c9e62372e298094cce831479276a2f22ff836105281e115cdd2adb13eab",
-      "renderPixelHash": "afd561a990e8af3dfcdd41eb5bfaee3f56fbebb9428d14d9a3d0ee4b614dac6b"
+      "renderHash": "9a7067859210ade24d07c41cc7e56a5ec0b41450277202e792150a1b6a1f764d",
+      "renderPixelHash": "5f88c3a61007803a4f2abac959698760c269097f68dd60847c21c05ce122b3f1"
     },
     {
       "id": "card downerd-magician",
       "name": "Downerd Magician",
-      "manifestIndex": 21,
-      "sourceHash": "4bbbe56091c18a0fc8286e78792c5167d3e9cd29f3a3a9a4310e6d3f0838fa2f",
+      "manifestIndex": 22,
+      "sourceHash": "8a1550c580186b233eeeb8da19c80eb5bd23a4f36fc50f6ed6d1f55b4bca91cd",
       "artworkHash": "3271ae35f7e172ad5f2ea149184ac821b2f9ecd62bfd0540767c6ba51abf3aca",
       "render": "Downerd Magician.png",
-      "renderHash": "c292dce036d44c44f7765281ed4d69d061316b9654b6ec009d9c1c6e08d54a61",
-      "renderPixelHash": "296499e1efdf4429716b3d8b3fc7d601de0cb992893986cfe15193fcdbcb5de7"
+      "renderHash": "6132272fb3859d8c8b57b9e8617bf682550684d1d70e76448e78b9605ff4f815",
+      "renderPixelHash": "0242ccd9f890c92f36d86f670a667e6f90d5d0ae795f4fa9d1199a5f5a8fca65"
     },
     {
       "id": "card effect-veiler",
       "name": "Effect Veiler",
-      "manifestIndex": 22,
-      "sourceHash": "da5a94badd4a7fbfb9b7bb6c5ebc6d91464612ce5f648c04ae904988eb8834df",
+      "manifestIndex": 23,
+      "sourceHash": "386c2065b3bc7af95d0926aa801d2fd66fcb5046ac71359e40bb431a68dfe6b3",
       "artworkHash": "3bc4be446efd84e0f4be821ad13ad8b3d301558650251a32e79ea74bd49b3aaf",
       "render": "Effect Veiler.png",
-      "renderHash": "2153782f3c81bfa872ea42488f6498b338fc2366a136ea4a76622191bd9b7473",
-      "renderPixelHash": "0a38b171fcf45f73c404c3b2940c4ad201f748562d0d797be3a1ec66ba570a0b"
+      "renderHash": "c4a92e594785cf3369cf060d0ad35ad1d48aede42ab8d2edf3fc417dc29747dd",
+      "renderPixelHash": "ad34f690187bed709757fc4ac896724c321dde0d527d4061e466e77f046c1539"
+    },
+    {
+      "id": "card el-shaddoll-anoyatyllis",
+      "name": "El Shaddoll - Anoyatyllis",
+      "manifestIndex": 24,
+      "sourceHash": "11738321d30da88f399d2f0aeb7fc288a5b2806b92b45163d58e9b2fe4d544ab",
+      "artworkHash": "5b8001540793b50554fcec5cfd9beb73375cc1de14f6c46832fc396e8cbf71eb",
+      "render": "El Shaddoll - Anoyatyllis.png",
+      "renderHash": "89f8fbcbabbca3e218ef0753722c3ed87c25b158810a0cde6d9095df0153b3e8",
+      "renderPixelHash": "d5ea714cebbaf29301b5d2b1022f4f0b02f43601056d09666e2b0ffc86edd609"
+    },
+    {
+      "id": "card el-shaddoll-apkallone",
+      "name": "El Shaddoll - Apkallone",
+      "manifestIndex": 25,
+      "sourceHash": "8d3d053f291d26fc2bd4ef9355e0908ee6b4327072609b7ccefe757d606b14eb",
+      "artworkHash": "8d9edfa20fc5d2d09e0d6943a88bc6c4e591c3680d6812bbe5d824452937b92d",
+      "render": "El Shaddoll - Apkallone.png",
+      "renderHash": "3d726854def8c89397991e76872684667e7ac95cbef4c44221013aaa8059fe1c",
+      "renderPixelHash": "a3653fd28626d5cb748ea3244b6fa157aef37b9131feec047c3b1a452f68ea12"
+    },
+    {
+      "id": "card el-shaddoll-construct",
+      "name": "El Shaddoll - Construct",
+      "manifestIndex": 26,
+      "sourceHash": "40d6abf4e15b7cab140f151c732d6dc684b14da5ec748ba0603e6046743dfe0f",
+      "artworkHash": "011fc8dc124aa9ebe12d95de8fae91d6346f0338ecc3309da84e09cbc3c6002e",
+      "render": "El Shaddoll - Construct.png",
+      "renderHash": "97a47eea18d592efa6abfabbb3e98ad9f455911f889558a490f47ed149ae674a",
+      "renderPixelHash": "71b644504a90763561af5675b861210f741d0abd98e5ff90bc847666deb49ff1"
+    },
+    {
+      "id": "card el-shaddoll-fusion",
+      "name": "El Shaddoll - Fusion",
+      "manifestIndex": 27,
+      "sourceHash": "25de855f1cc4d0638ee5f5ced53d384d4cc5761de38148738d6dbaab85b058fc",
+      "artworkHash": "b6be10b1f6e069c518748d8c85348676bd89677e1fe5d449179879dd89832b93",
+      "render": "El Shaddoll - Fusion.png",
+      "renderHash": "834bbf83e4b124329082fc75c5dddfc17f1497b46b3f2bf145a93b0285533c4f",
+      "renderPixelHash": "33cc5c5671f8f59b435f37c17adfeb4f1718f76604bf2c7d47e2beb4297fc3eb"
+    },
+    {
+      "id": "card el-shaddoll-grysta",
+      "name": "El Shaddoll - Grysta",
+      "manifestIndex": 28,
+      "sourceHash": "e27840fc134bebc2c170ff6ef935f26e9e5c77690515c9220fbc078d770aa609",
+      "artworkHash": "5437ca794021d1ed9d530f558d10357f3cb994a02a713eb7459e1264f140166d",
+      "render": "El Shaddoll - Grysta.png",
+      "renderHash": "08bca937390b12caf4ce44624f85747c1c77865e661ffe4942be5dc327e09373",
+      "renderPixelHash": "42b3070c259a5c8603e73a98e85341dd20ccffc61cb8b56ec605e93bb82cb4a5"
+    },
+    {
+      "id": "card el-shaddoll-shekhinaga",
+      "name": "El Shaddoll - Shekhinaga",
+      "manifestIndex": 29,
+      "sourceHash": "594c62af63d1771c8ec0c91d329b3d172c6e62b0d9916f7483d4fc2cd33d5535",
+      "artworkHash": "f5bd058ffc6c1c84da148973bd85c04f1a98353c17dbd3ba54fe4985d83bc5e5",
+      "render": "El Shaddoll - Shekhinaga.png",
+      "renderHash": "ceb5c12f84951a2a481bef89a47572ae6ab30b8e0231a019e3bb7217c0562080",
+      "renderPixelHash": "267b7cb721d80055ac5e6dd83546cc9696c79ca4eb5ae025772196cc6448bac3"
+    },
+    {
+      "id": "card el-shaddoll-wendigo",
+      "name": "El Shaddoll - Wendigo",
+      "manifestIndex": 30,
+      "sourceHash": "e25f7d76cc6e4e1048584992e050719f39c7684f5ba2fbc948d73a06271c918c",
+      "artworkHash": "f3f18df5c290aaa70bb56d455d4bad2e7ee53f742ad6e43c56926007556e264c",
+      "render": "El Shaddoll - Wendigo.png",
+      "renderHash": "6d50f0779ddc46f777bc8266388349d340ad2da7aeea5ec2617ea8f7da932099",
+      "renderPixelHash": "8d555b58d49e9590bc63c90982160a2763281d0ce53fb36d5345d5c2e03bfcb0"
+    },
+    {
+      "id": "card el-shaddoll-winda",
+      "name": "El Shaddoll - Winda",
+      "manifestIndex": 31,
+      "sourceHash": "d8a0e0c7f451d01689ee6af6f18ef13cbd202dead3419be8af30c369666e5708",
+      "artworkHash": "c78fa371a8598bf2e3676d9e7c3bdd477355a74d8e6429986dbabae7c97fbd7d",
+      "render": "El Shaddoll - Winda.png",
+      "renderHash": "2ff53e067a2a70ff0efda3cd2dc4dfa151c7270f34edf930d0ddc7284109a4e5",
+      "renderPixelHash": "ca4e00996a7482efff7ffd4bba7d1ce8f3ea05b81401a80fba99856bafc15d95"
     },
     {
       "id": "card evilswarm-exciton-knight",
       "name": "Evilswarm Exciton Knight",
-      "manifestIndex": 23,
-      "sourceHash": "7dc4d4b0fba90c935172ca65a90dbd774953377f6501aea10b1fcece752ece48",
+      "manifestIndex": 32,
+      "sourceHash": "5807fdc72d0cb487cdac8334e2cacc2cb32312167246366e2e3daa4bc28eead1",
       "artworkHash": "ea13052e7a3be172d906f154051898a3d1ff93f76dd7f701e6c4af424be890d3",
       "render": "Evilswarm Exciton Knight.png",
-      "renderHash": "26323ba71df3be8b48e82c28f305b788a39d2906148b3569c52cec1504c84bae",
-      "renderPixelHash": "996c7bddc06890e6b735d7966f64aaf155dc1026b0ddfeb63a05191007f34924"
+      "renderHash": "8b02394b2d86b04fb61d0dabe80cec146c437e2c14e7734bc85c0b5e893c091d",
+      "renderPixelHash": "2160edba9e06e885da0f27969717595d71b802e9f10de8e01a812ba492fc322e"
     },
     {
       "id": "card foolish-burial",
       "name": "Foolish Burial",
-      "manifestIndex": 24,
-      "sourceHash": "e987708b45fcba4c35bbacecc8b8a699fb2e23bfb63c1b14b44c293ed445eb81",
+      "manifestIndex": 33,
+      "sourceHash": "563d9a90260582c76dbc80c12499df12e200b331cded250141600c063f5bb7fb",
       "artworkHash": "8acedd8a7ea4077f59ffb5c0e53584e16a233657b76622d1def118c109ecee1c",
       "render": "Foolish Burial.png",
-      "renderHash": "b9be8fd49bb8559f22c17dc3abd82b2be981e21d607dae244521f652b7cf3a8c",
-      "renderPixelHash": "e807a9ef3efb5f5f5cbe8847ec333fc4285c3c338bcabfebc85b5f988d3791d1"
+      "renderHash": "78f57605c7ee9099673f0904c12fadbdee15b29fff60589341d2a1e991637486",
+      "renderPixelHash": "2d22561f14bf3a37b1cd2c7f7a728c8366094f9bba82bc620464dd324ccc86a7"
     },
     {
       "id": "card gagaga-cowboy",
       "name": "Gagaga Cowboy",
-      "manifestIndex": 25,
-      "sourceHash": "a01cb5a627e89b6fa2232bbd66f40b4e969a1f95afcfc39a8d044a4feb8d8fae",
+      "manifestIndex": 34,
+      "sourceHash": "53f010cfe128813c7115296ff7457829e0c54739f32564bc704927eb06994090",
       "artworkHash": "0aaec9d72dd1f2b5657236908de6a07991b21302da5f5a9641b79383503dcc33",
       "render": "Gagaga Cowboy.png",
-      "renderHash": "473d042ee99bae3752ef859d4f4278d094cddd3ec7ae44b84d760c89cf4717f0",
-      "renderPixelHash": "70e74433bcef692b80b907e8f5e59a61dc368d1a5dcb31f80ad00cb417e7e602"
+      "renderHash": "a5470807bc3bd4381c0c860f3626e7458df89685a42b558c899ec846e3bfeba7",
+      "renderPixelHash": "aca5af5e4a9968de163ca83a97950cc05343ed9609ca7032a3b3cb9d8d36a6c6"
+    },
+    {
+      "id": "card hel-shaddoll-hollow",
+      "name": "Hel Shaddoll - Hollow",
+      "manifestIndex": 35,
+      "sourceHash": "bbadfae9c8407ae2529d3883bca4bb74ad761b994530765778896552a31a3506",
+      "artworkHash": "d2d5bb4572815b1dad9904b24758cd54fb5a9eb9635b5c12e5424004332bada0",
+      "render": "Hel Shaddoll - Hollow.png",
+      "renderHash": "3b059ebb98f712499dfb7109cdd4ff96071f99d7075c9793580067376aa249eb",
+      "renderPixelHash": "66c59a8dd1b5895ed0eb14a5f45143ff9ed8a585840f5a6da3854bcbaeb1c45b"
     },
     {
       "id": "card herald-of-the-arc-light",
       "name": "Herald of the Arc Light",
-      "manifestIndex": 26,
-      "sourceHash": "890afa18f63cc1bf377d4d702af6c047e8430c9277368b9d5aaf052932244e8c",
+      "manifestIndex": 36,
+      "sourceHash": "9e107fa2130afbe6ea88adec8f0ae202da35f80ec03d2a399cbb48ab96c12b0e",
       "artworkHash": "05c41dbb6f24ca70bd44fb975eaf9a3d14990197a031b79946e1519c8f869baa",
       "render": "Herald of the Arc Light.png",
-      "renderHash": "400356b5c6c2059eb98ebdc96df0127c362f4bb29e36c3e670ae4b9d5b0a1ef5",
-      "renderPixelHash": "39acbe5b1b4daeddd79cdfd8028ef3fa7e634428d4c98fa77f5b5f5ef8d047d5"
+      "renderHash": "9c9750d4bdb84dd83f7413e53f96f4a964adb99e20a8896f4ce2b816875728f3",
+      "renderPixelHash": "e06b54b8e0142bef8081c715e8f6ff13fe9555e081ea07c725765b1b3cb3fd42"
     },
     {
       "id": "card karma-cut",
       "name": "Karma Cut",
-      "manifestIndex": 27,
-      "sourceHash": "cebc3229d64b8181e4bf7094b2ca67016f2bdec9bd29ca795800277bfc888895",
+      "manifestIndex": 37,
+      "sourceHash": "67f4b0388ad361ba83f1f52aacbd472b7e6315fe68524cf3e4ba815cb3038fd5",
       "artworkHash": "62deca52c0f91c8c63d9fe184d42795fd04869671c71e20b5b8e77da2750aad8",
       "render": "Karma Cut.png",
-      "renderHash": "08d6ad3d849b19a9628822a2ee1ff067bfc874ba218d29914a26ec5059fdc815",
-      "renderPixelHash": "87cc848b512c15088229a09abd7ff95c1a8b313be71d4b9b66cdb9021991b94c"
+      "renderHash": "d276d9e2aa0640c9787e7154332e5665bad36a60029f951742d422e325fc4904",
+      "renderPixelHash": "482b8b7566b675c865c87b0549c0de64b8cdcbd9b81d598720918e276d086c7a"
     },
     {
       "id": "card leviair-the-sea-dragon",
       "name": "Leviair the Sea Dragon",
-      "manifestIndex": 28,
-      "sourceHash": "1122501a6ebfd44433bd53c89bcccccec87ecb7f248a8248ad3a62e43790dc24",
+      "manifestIndex": 38,
+      "sourceHash": "ffef4c9133bd2b404a09bc13976009bc9ec8864c6ed2aad02fa742a543cae906",
       "artworkHash": "da50c2c217a5ed79972011179ef793fbf7689e04861a856a136268e8cfd4c421",
       "render": "Leviair the Sea Dragon.png",
-      "renderHash": "b4139c4d6539c236bdd759eeaf04e1263df7d956478bc9f66dc6d1319d753ccd",
-      "renderPixelHash": "1382c71af05a059ba328a21c0f78a1437fdd6d8bb1cfc4ce69b26b984c616dc7"
+      "renderHash": "eedb9cdcf749342e67c8e60405648ea375af7b7da24554933522dc5c99d2df36",
+      "renderPixelHash": "c4357d67ac85084ecb17da35a43a8f5c354e55efba79d7cc4d5b32ce38261c60"
     },
     {
       "id": "card manju-of-the-ten-thousand-hands",
       "name": "Manju of the Ten Thousand Hands",
-      "manifestIndex": 29,
-      "sourceHash": "451e596e4caa980dce0ae5517243c5a42112771e052143bacd2ab2957121a6ec",
+      "manifestIndex": 39,
+      "sourceHash": "e77badc4a70a72f1ca3dfa5a4ba2907f0a549919916723ac71f743d2554b96b0",
       "artworkHash": "452cc06b62d4d8d2b8de3352705347538dcdb7c5d3f147d1d097e5cb5729a125",
       "render": "Manju of the Ten Thousand Hands.png",
-      "renderHash": "756a68c5db1e7eeb802a87496e1b722fed7ef46b669e443ea528ada89ea9a4f8",
-      "renderPixelHash": "b3329f43a47dc6b4986482bb0b7aefe508b57bf50a7d4983f8c53e49d720a5df"
+      "renderHash": "214a170b6e49dd5c36bcbae4c670d2e7df23fd7665eb233894eab6ae542307c6",
+      "renderPixelHash": "bbf13ada53c3552b08b634fa89cbd14ff71e40e7cbca5ab47d53f23e9ca18ad2"
     },
     {
       "id": "card maxx-c",
       "name": "Maxx \u201cC\u201d",
-      "manifestIndex": 30,
-      "sourceHash": "a0b4169b824ee7cb4024d391e4d07d3d1cb92d36cce0a83b58ea10e4e8694b70",
+      "manifestIndex": 40,
+      "sourceHash": "39144becab545b25e7a851b95334c61a4008df925104cbc4c7bbedb2a6c2b50c",
       "artworkHash": "7e865bc202516b07c585e40ff0c390e6a9a6f7da380911a8f2a40f4c21a96d75",
       "render": "Maxx \u201cC\u201d.png",
-      "renderHash": "f75a9de9d2c58401cb3a7ca681c5e7e62c1ec5862797d1609bc25cd69fd2044f",
-      "renderPixelHash": "f9281fac25e733c09ad98fac492e32e757d9370f7fef588276a9425055da3848"
+      "renderHash": "1e0f557b298ca3845374515365cdae0b8dfad9b71135bd8649a7039cdf2b45fe",
+      "renderPixelHash": "276546ba24e631c6dea166333fa556e68d546b96030058d9d0fd53d8fd54f581"
+    },
+    {
+      "id": "card nael-shaddoll-ariel",
+      "name": "Nael Shaddoll - Ariel",
+      "manifestIndex": 41,
+      "sourceHash": "bf4e919a3303ce0e8007140c1a527950af4a2a9fe9acdc57dcf796e2d14ce8ab",
+      "artworkHash": "2a27b64034d473e6946bcea85befeadfe81ff37832ee71414824df76d733eaa1",
+      "render": "Nael Shaddoll - Ariel.png",
+      "renderHash": "07455ea4645a7c95e4cf406f4c67003c6c729e4ebe01fde5f1101c1f705df770",
+      "renderPixelHash": "0bcf9663c22a3439720c8aa2bd731fb708410e51a91f47efe22871f216ae6c84"
     },
     {
       "id": "card nekroz-brionac",
       "name": "Nekroz - Brionac",
-      "manifestIndex": 31,
-      "sourceHash": "46fe9ba2f66b43feb1ad2fda96569c4801b047379af7868daef5cce3855c2059",
+      "manifestIndex": 42,
+      "sourceHash": "77c3f0c45317aaaefa0ee7032e7e20425231c5dc8d4659dc062333e4fc7eaf9e",
       "artworkHash": "644da7b7a3e34be23333c43c8144abf79f27ac92ee741caa9a794063461019c0",
       "render": "Nekroz - Brionac.png",
-      "renderHash": "952223baadf8f57d1be2cfd04c9268d90749c20ed89d50c07d9f46b7c5af54ef",
-      "renderPixelHash": "b7dd8fb575f370968d53fd4cabbfde332d1efae1f8b2b80facc2c3faaec5ec2b"
+      "renderHash": "29d1ec63a7f4ca9d7e652ff5c7fcfd320778cafebe60c886204b3ffbd33e7201",
+      "renderPixelHash": "eed332d42a49aa6ff3684cd2cab135341897c2ab8ca703b2b29dbac0e2db72da"
     },
     {
       "id": "card nekroz-catastor",
       "name": "Nekroz - Catastor",
-      "manifestIndex": 32,
-      "sourceHash": "c5434d21e70104839416965f798176d61ece876b9d0293ed5d49e6eb9f147478",
+      "manifestIndex": 43,
+      "sourceHash": "34d3a763e30a047f7e5715f07b10010070fdba308defb0a8c58cb43d331a46af",
       "artworkHash": "c60067d1243b42cf119f6a32fca70b637e431e9111f8803baf3dd4593e8cfa34",
       "render": "Nekroz - Catastor.png",
-      "renderHash": "f846b5f3fa10503243ae54d4b3ae3229778e94608b813d10b05aa05751843fa8",
-      "renderPixelHash": "2e9052b43877887b921e7fcb63ffd342df2b6289d2fff457f5f0e8434f38f835"
+      "renderHash": "fb173db460e5bcbc0baeeb91eafdfe6a19690dd9843251dbe81de78b9aa2baa2",
+      "renderPixelHash": "02bc427b9300699d25152192d4aea8fbbe4161706beebbfe9bfad8fbaf2e9e3f"
     },
     {
       "id": "card nekroz-clausolas",
       "name": "Nekroz - Clausolas",
-      "manifestIndex": 33,
-      "sourceHash": "dd5e8945c7630ee4ebaf2b1e74755792204431001d1fee4ffdda735137e2b256",
+      "manifestIndex": 44,
+      "sourceHash": "4816c67b53f85276a40b47811c552c9afbd428f16c3368053200752bfa6ef4f0",
       "artworkHash": "f387aad074d9c7b48b5b3f3b0addb0b49090e1161f56e7d302baa125c1bbdfa6",
       "render": "Nekroz - Clausolas.png",
-      "renderHash": "af898855ebe6581d6ff9e9a244bbc3e6474bf8dddd0c8e251f2a5d1705672ce2",
-      "renderPixelHash": "e38f633bf04dd10d30064fff4d1ce164ae962d7b12b121daa42812291acefcfb"
+      "renderHash": "d2bf40cb3688f3157d9a41b6ca4f21afe08e3663b85c2cea5f9dc3ff0de316d8",
+      "renderPixelHash": "a3be667dcae34be344ef476678494c305ee9316c04d4ac97893488ffa1dce225"
     },
     {
       "id": "card nekroz-cycle",
       "name": "Nekroz - Cycle",
-      "manifestIndex": 34,
-      "sourceHash": "94c7eb16792b4c93301e2b9e7b3b257c290e0ac5ebbcff4f2c82bca10cee6cd2",
+      "manifestIndex": 45,
+      "sourceHash": "0b412291de11c64bc0c8445c5f9ad175781b4f719d35436c1c525594d09dfedf",
       "artworkHash": "eb5b523fc1655da9be80236c6e091a5cc8589d5f784947f8e9dad24a4d6de1a1",
       "render": "Nekroz - Cycle.png",
-      "renderHash": "72ad2dfb643555c63eb502c39c795410b00cf4410cbedf1808c7bf359eda5bc5",
-      "renderPixelHash": "554886c717ba8e0df8f9bc5ee4b9577aa20e6f23877fe3b500102cd8638961a4"
+      "renderHash": "4c325ce936400d3ab2ee0d1751d039ebbe72aed2c01b6a68d8c7877aafff6628",
+      "renderPixelHash": "2bc2748c7779f0212327a3e357ddb7e744158fc9100348c687de47024108de54"
     },
     {
       "id": "card nekroz-dance-princess",
       "name": "Nekroz - Dance Princess",
-      "manifestIndex": 35,
-      "sourceHash": "e968ca18612de474797f01027008234cd086730c2dddb19ac83f0e74c640def2",
+      "manifestIndex": 46,
+      "sourceHash": "c07d4cccb54ffab21537b02428c73c64e89d4f22cec23699e11ecd7acee4dfaa",
       "artworkHash": "63c4b53fb1c88bccb0fdc669bb556775ae70a4ae4a526d91a00b0cf5aaaaa3fe",
       "render": "Nekroz - Dance Princess.png",
-      "renderHash": "d48f30cfb13d25c2f7ea86a300a5c0ac72d5e427b49b14c7a8e2d5a847dff0be",
-      "renderPixelHash": "91376dce9727e78d4cc3c8224c034907e2beafd9e395f13248e26f61e5390dc4"
+      "renderHash": "5e5f663ba6926f6d33e3e6dfab5d8c62b56e879485fa65a2313f5fc15cf7562d",
+      "renderPixelHash": "cd777c6ec393a40dd08f122115836053c94532db790495e45fc176663ece1379"
     },
     {
       "id": "card nekroz-decisive-armor",
       "name": "Nekroz - Decisive Armor",
-      "manifestIndex": 36,
-      "sourceHash": "5f04f3831179afa618b7507fc5772f9a1c194a9e3cb0abf31338770318fa2563",
+      "manifestIndex": 47,
+      "sourceHash": "affa7a8164de4483fa319ac064cec29c4f675861995fb1fa1bc4a7cc7c5614c3",
       "artworkHash": "3e99ad69252d50939ec5ae799654b8048bdd8db341cc7d9c973a9f218fcbcfc5",
       "render": "Nekroz - Decisive Armor.png",
-      "renderHash": "e9d699688f76a99f994fb85095dd3ba19211b2788d06b4fe13d56cbe269cb140",
-      "renderPixelHash": "6498ad5d5592770373088b40d0a8d7ae9061811fa7c7c7aff95dae3e3022b816"
+      "renderHash": "0dbf88bfb33f6532a758f0c8129a51f3edf3d51096fc678714aaaf2ba28dbaff",
+      "renderPixelHash": "bf5d0543e365931cbc2e6c05236202dfe65ea8e114e33b685521f04dd8c13115"
     },
     {
       "id": "card nekroz-exa",
       "name": "Nekroz - Exa",
-      "manifestIndex": 37,
-      "sourceHash": "2fbfc26d052ade24b297cb1dad0870db53855cb4c83d7ac399409b611a177c23",
+      "manifestIndex": 48,
+      "sourceHash": "5b11b164c4087d558a679ef9626ffc81ff2c53610b0e0ad562a5cf4143593208",
       "artworkHash": "f347c0faffc05290e2983294e7bd08c26fea6c544e6f5d9f4c8a726c64d6f0ce",
       "render": "Nekroz - Exa.png",
-      "renderHash": "ce3b77e155ab17cbdae91c3e04e05f60f5aa76959083320c9537d7a4a2d858cf",
-      "renderPixelHash": "2277fc8e7a31503cbc30716412c372be75e0ddae36eaf31e390568778bee1514"
+      "renderHash": "3cbff33da9873429484b77b18eb02f1b7c3c461083fedd9a795ac8628d650e91",
+      "renderPixelHash": "9082c1d568a32a036855321829233cc5930acc5579afcb503c2874e1343f31d3"
     },
     {
       "id": "card nekroz-great-sorcerer",
       "name": "Nekroz - Great Sorcerer",
-      "manifestIndex": 38,
-      "sourceHash": "63b9894548b5a78bd334ce54ddc0ca332cd9778ee303d647bc4ab1643cda2a1a",
+      "manifestIndex": 49,
+      "sourceHash": "0320ad0d6af889ed7c79fc75057ad1b47db70b6bf7e4f7bff2b702bd01a6f707",
       "artworkHash": "9fd95e96e2d51a25f06d68c8bd2f4907763c92db3bad542af82e59d421830eec",
       "render": "Nekroz - Great Sorcerer.png",
-      "renderHash": "2c183c81eda6ab0254ad11755cb7773f90348fb8992fc166a2d93e69546468d5",
-      "renderPixelHash": "b41927baa9f21b1d644d69b3618adf1fe353562530175e31e40a7a0f636e8f33"
+      "renderHash": "d11435cc24280d38298d7818cf5e7a136f19c1d5e5a00926ae2bbd4a512595ab",
+      "renderPixelHash": "6200017bbe6e7efacfe45c39caa434fe57108c1a87c24bdf66bc84096db34aca"
     },
     {
       "id": "card nekroz-gungnir",
       "name": "Nekroz - Gungnir",
-      "manifestIndex": 39,
-      "sourceHash": "f21255a2b82fadefeafaa0234b37d5d0cedf0f5a2dde88bd14a3ee0f68e78036",
+      "manifestIndex": 50,
+      "sourceHash": "6e1c27ca39f3358b2fc102a7f6b17194aa8a9e9cca81db81f9bb040024bcbb42",
       "artworkHash": "6d4260f2ed3357de5be7b4cd987dadd44d10e00a80261fc094da96dfb2df7208",
       "render": "Nekroz - Gungnir.png",
-      "renderHash": "e587257588e07611e11dd4a071454729e38e300eede92a65801f663acf46bb0a",
-      "renderPixelHash": "112dce921ef05b06cfcee3ae6ede744f286297030ef1532dbbea6b6db36e3f02"
+      "renderHash": "a5d40ea2214df603a826d5913c1cf820d0bcac8dc55a318569974760905be20c",
+      "renderPixelHash": "766d46cbbb57b8281334f56f03b028f6c75e799ea4d532e92b079cd272e71a1a"
     },
     {
       "id": "card nekroz-kaleidoscope",
       "name": "Nekroz - Kaleidoscope",
-      "manifestIndex": 40,
-      "sourceHash": "ce79f962e9be8e4a529c99c6f7a0aeab3911ee9cac59d8d01fa009b93b8ae74e",
+      "manifestIndex": 51,
+      "sourceHash": "9596c4dbcdcc5644bc0336e440ea2bb4b5c4422266cf356e0820ba16a4c6f2a7",
       "artworkHash": "e531874776902bb6452d17612742046b260d4c9f3bccfe60c18b83cb1236d043",
       "render": "Nekroz - Kaleidoscope.png",
-      "renderHash": "7092c7b4ad20560a59795892bd1785c676c0409291f7fa6a8c6a67643941b923",
-      "renderPixelHash": "ab12ee1b91a75d2544fedc77bac80fdc891f92d0afa107b051e943b936264dca"
+      "renderHash": "86e78efb1accf00a4e4785d744aebbb675b6fe93c3d0a2cb4ae679b8e3bd62da",
+      "renderPixelHash": "50fdc0f7bfd225992f4cf9624f3c86c32d8f74fd337c0bccca7bfc0989fb8bba"
     },
     {
       "id": "card nekroz-mirror",
       "name": "Nekroz - Mirror",
-      "manifestIndex": 41,
-      "sourceHash": "5239a052c14ca51777c33673283e4c6aa884f893a89c5e6c0159a7f1b158cb19",
+      "manifestIndex": 52,
+      "sourceHash": "31da6a5037782b5a3ee1052ff16320ebcac6cf56e16c0a9d298cc6bae85dbed3",
       "artworkHash": "ae3e8d9e729382e8cd39752bf96373553aca8a1ed69074cb596b8eabc2eda2b6",
       "render": "Nekroz - Mirror.png",
-      "renderHash": "78e03865d4500ce6b17c4b8dc2f570802cef1cc20c678038ef5ed45b71c3dab6",
-      "renderPixelHash": "cb1e0e10829c891ed99db52dfab4a0f0547c73136e18278c8e32d7bb051e7352"
+      "renderHash": "065f2aeaf6c92105aea2901255a548e563dbed8bb937068d4c5f71a713fd7607",
+      "renderPixelHash": "266efd3818ca430a3709a3d5d24dacbfec3c2e9fa1cf214ce5263c92eadc68c3"
     },
     {
       "id": "card nekroz-shurit",
       "name": "Nekroz - Shurit",
-      "manifestIndex": 42,
-      "sourceHash": "b60234f6d2668a909ea0939ebe012521a840c29040b0ae0eaca601fca3db3af2",
+      "manifestIndex": 53,
+      "sourceHash": "05730c7c896b7ca47124c6167d535a043d9e3151baa7d56e37cfad7c7fe10cd4",
       "artworkHash": "b8a7c55f451553e0699947d192ff5b8d897d4ba0254dc1366345a414f98120b8",
       "render": "Nekroz - Shurit.png",
-      "renderHash": "87bc370e580479bea36bf1465141ce6388ebba41017a42ca3094a47c4dec4e64",
-      "renderPixelHash": "4039f84b215a042de7a246469c39cb871a46c04bf887cb83d736a206bbaf6e37"
+      "renderHash": "c68cb394657c735384d9a62b43c20c855f18e1ba71877cbec705ece0ba46e38b",
+      "renderPixelHash": "20aaf8f76f93706f82df36ec664027b2eb3fbf5ad55afff2b966549f1905a27f"
     },
     {
       "id": "card nekroz-trishula",
       "name": "Nekroz - Trishula",
-      "manifestIndex": 43,
-      "sourceHash": "4c3d99b861daaad92bd427003571135f7f91df17e9f3a1f61190323b1e7ad0eb",
+      "manifestIndex": 54,
+      "sourceHash": "b24c1a28e9054f7638d7b560aee0a0cd06a3d7f8bbf4996866ff8bbf6c247f09",
       "artworkHash": "3ca0d78dfe365560848b530fac51e405afa13b91fa1659893b9aa71343d81a21",
       "render": "Nekroz - Trishula.png",
-      "renderHash": "b4a9670683cc52a5db1a28ebbda6d9d53952c6dc65b276b937aaba5d88aa666f",
-      "renderPixelHash": "4f0db20bd570d5dcd93cd1db99c1e56e9f00d69a46d21a489f855568a7ba1e48"
+      "renderHash": "8058ba422d3bd3dae0e74eb76edc13bb1a7989059491efbcf4e5ad04d3af8353",
+      "renderPixelHash": "fe596b1de04fd44d8d92ccf47215d982cf4a676dcda7398f1a6bff1433fc5621"
     },
     {
       "id": "card nekroz-unicore",
       "name": "Nekroz - Unicore",
-      "manifestIndex": 44,
-      "sourceHash": "a312b8c9a7af077b704d429c6e646489a31cfd293712e2ca826e1a06075526bb",
+      "manifestIndex": 55,
+      "sourceHash": "deea07add20915160e4c2dcf4e4cdc47bb6ccd67b3a8c92ea97a630da3806907",
       "artworkHash": "b119ac1b71feae88b21917a896ed33406627ad0598b3961b30cd0dc605e0d8d8",
       "render": "Nekroz - Unicore.png",
-      "renderHash": "d196a9526dbccf404a60d4da5c7a77efe03ce8b00102120bb7241237cd42549a",
-      "renderPixelHash": "50cf4aafafcd7778f438f36322f67a9f1463f834edcd561bea315e0b9863c9ea"
+      "renderHash": "9c39e88a0d16139ed516b204cced9ff91a0e788c3f6d7f55629cc82e2b9f3539",
+      "renderPixelHash": "d3db01937d2eb3430418b5ad5f2912d43fc2f910a4d771d82f1792ece870720c"
     },
     {
       "id": "card nekroz-valkyrus",
       "name": "Nekroz - Valkyrus",
-      "manifestIndex": 45,
-      "sourceHash": "9ab6515d0f67e83b9a34305a255877d2f1cd9f26436b1c7fbfaba97157be56c8",
+      "manifestIndex": 56,
+      "sourceHash": "2f1899ff3f6c644b777173daa5147475d6e72e6bc126e1e6ebbce5c8386d5034",
       "artworkHash": "11e748dd94f55b9d6b10125862c226c4be956f73dca9aa4736b0e10e168a7230",
       "render": "Nekroz - Valkyrus.png",
-      "renderHash": "d896c11029c216963d3f8b6a3c1ee985d20ed7cf6df8f5ed1bba0665ec4439b2",
-      "renderPixelHash": "1e1f6f84e5f27f24a052154d77999ee787bcc8584b20beed7aa4f138c972407f"
+      "renderHash": "cf60a8343c3a016cd901459dc71a8905b9167efb8a767f3a56542b85f9ec359a",
+      "renderPixelHash": "eba56fdd2f726054b7688683db7aeed9a263a94d29655785325ae9b5444da0b5"
     },
     {
       "id": "card phoenix-wing-wind-blast",
       "name": "Phoenix Wing Wind Blast",
-      "manifestIndex": 46,
-      "sourceHash": "2eafbb8b5a6bc4ad6980162c60f5291c44d9d847dfadcb3fcfc443a5546bbd6a",
+      "manifestIndex": 57,
+      "sourceHash": "35dbcdc61b5cf63ae8cf059b6538d01d0d1d77d0fab1d6de785b241dd811ddad",
       "artworkHash": "66e2766b7e45c73b16a861496ac2d4d60f22c1559cbe507ad84205ff156d4455",
       "render": "Phoenix Wing Wind Blast.png",
-      "renderHash": "fb40a82ae75a7e0a9883635fc372904c91ea50b3bdd7e626ab32cdf0ec565e2d",
-      "renderPixelHash": "65893a9685903e27d57099d083987c4f6ed0239e7ab81ff2048367653531a205"
+      "renderHash": "0897774851ecc914f548e6a60ca9867bd71d67f15fe705effb999d04c1df8fbe",
+      "renderPixelHash": "a59d044f155a2d06e42b7f492892f17d0e60fa16590a8ca1012878516082e393"
     },
     {
       "id": "card preparation-of-rites",
       "name": "Preparation of Rites",
-      "manifestIndex": 47,
-      "sourceHash": "001cba3de43630325fe7b3b6d947f14d8a77e00fc8397f72741a75acbe770f7b",
+      "manifestIndex": 58,
+      "sourceHash": "91a2d13f2d5a8ebfe78b124688c8150c5f7d19867d0e84db8bd97ca1a67cd410",
       "artworkHash": "5f0192e2776117df0c45d6d56f302985dd0fba0cbf66521b93d81c9f1ccf57a4",
       "render": "Preparation of Rites.png",
-      "renderHash": "70d8db238bd3620e2554313cba27ba04bac9943c2ca74d289bc3c158fd8670f1",
-      "renderPixelHash": "dc1b6dccb37f7975b1ff60021a8cbcc4beb2a576d954b010af565dd88eff6e28"
+      "renderHash": "1f6f183d02909b93442318c9a662e88bae1de214261882c8f591288936ee8a2c",
+      "renderPixelHash": "bdb616703c310f46163343c6475086d8622d091db60664c4c14fab2ea0514fef"
+    },
+    {
+      "id": "card puru-shaddoll-aeon",
+      "name": "Puru Shaddoll - Aeon",
+      "manifestIndex": 59,
+      "sourceHash": "06e0fd9393c75a388919207892458314b74df1c11ca4d7aeccee6439286da1e8",
+      "artworkHash": "3cdfc5a179aa8de25f4440f4f94c4e4f2aec3afab51588899d85b22bf598a8fb",
+      "render": "Puru Shaddoll - Aeon.png",
+      "renderHash": "a2975a7332633e11a51f2fde92af06e07cbebdcf228a8e1b4b1d2ec138488606",
+      "renderPixelHash": "f05f4c1507e5cb1c39ce494dfc7f4c5de4a46548cac39b563b50f5779d94964d"
+    },
+    {
+      "id": "card qad-shaddoll-keios",
+      "name": "Qad Shaddoll - Keios",
+      "manifestIndex": 60,
+      "sourceHash": "6cc287ac3071902344394431030a73a5f1eb077f0210870013695bfc75e7752c",
+      "artworkHash": "a95bc24d598fde86bf316688b9c0a5015a134967b5f04ccf47eb0d3e7aace6a1",
+      "render": "Qad Shaddoll - Keios.png",
+      "renderHash": "e23ed4e04d401b54ea578f1d4030cae7a163cbfa4ffe27048bd6558276b4440b",
+      "renderPixelHash": "f16e96fa6cf3171570a3016ffdb353874ef07834789a0b03d4c2578010662a97"
+    },
+    {
+      "id": "card ree-shaddoll-wendi",
+      "name": "Ree Shaddoll - Wendi",
+      "manifestIndex": 61,
+      "sourceHash": "5b9b56fc888bde56278ddce42e60f84e007c25e06ca26fa1af33a5d7c3d216f2",
+      "artworkHash": "57735e118bf28957af8f39a86372d93d1cb82528eb0ca2e8633e35c2489e50aa",
+      "render": "Ree Shaddoll - Wendi.png",
+      "renderHash": "9bcd9db25442e36c7fcab9965d6cdfadf3a27b2a4d3ee3d34c25f66a1910fc46",
+      "renderPixelHash": "6e641be9bb419c7384a2dae8439049c3250f6a6171193f11b89bda1df5d4d0f5"
+    },
+    {
+      "id": "card resh-shaddoll-incarnation",
+      "name": "Resh Shaddoll - Incarnation",
+      "manifestIndex": 62,
+      "sourceHash": "e0091f370fb90d56811943378c3d288647b0c712987131b4d9adfef288256f69",
+      "artworkHash": "819d1e94ba19eef71ee5682a51aa2652e5ad46f7926a9f8cf7025018639b138d",
+      "render": "Resh Shaddoll - Incarnation.png",
+      "renderHash": "7714141e597a284f0b499d4f1645854fd4f43d1154ac44405efe455dd039f1e2",
+      "renderPixelHash": "5f98d9712293dc7bca851f0e43e00d2c8051403d8185c093610d89f38517332f"
     },
     {
       "id": "card senju-of-the-thousand-hands",
       "name": "Senju of the Thousand Hands",
-      "manifestIndex": 48,
-      "sourceHash": "e6801e194f90835ebf99389abfaa5d254ccbd72fd99ca9396562f7fe62e7237f",
+      "manifestIndex": 63,
+      "sourceHash": "425c95062d0b7be3d55623ac10ed2929e4805e2aaf3815ad8acabb529c32d31d",
       "artworkHash": "8ef1e43344c12fc5139ec34d134025f45ecb6671487597bf85178fcb3a77bf94",
       "render": "Senju of the Thousand Hands.png",
-      "renderHash": "57c7f99082e8d2cd3cce9594bce8730d145f839ddee06008abd97289f5d54e79",
-      "renderPixelHash": "bde21e6db2b9e914e598da0ff606dbadef3817e2b8d3da2154fcb20c809a8bb0"
+      "renderHash": "80dba60ecda89b111336565b8811b733df305f74906acd9f23ab7a441b896dab",
+      "renderPixelHash": "aecfec65aedee71ba01533c34beba47936027ba139b7d2bf04167738f6760c1f"
+    },
+    {
+      "id": "card shaddoll-beast",
+      "name": "Shaddoll - Beast",
+      "manifestIndex": 64,
+      "sourceHash": "426fdc264a118082fc286a16e62f3343016f8dcab5a4aff0cbaca49ce74c0452",
+      "artworkHash": "03bb507a54ac1a4cb308191cea53a66c9c806a91bd11a639fffb45a8998437d4",
+      "render": "Shaddoll - Beast.png",
+      "renderHash": "1a80af24335848ff411c5e8bcf44761c2fe661437358423511dcb753a27462cf",
+      "renderPixelHash": "3f1b8b8a3173c9110819ab8de1e2ceff96d22c2fb979733252b9b6fe147df19f"
+    },
+    {
+      "id": "card shaddoll-core",
+      "name": "Shaddoll - Core",
+      "manifestIndex": 65,
+      "sourceHash": "1ee7fd9beb4528fe9caecc6c0144ffb9855a8497d11f492468a270dd7d8d31ed",
+      "artworkHash": "bd6c758c30f558eef9430c5337a057cb46ff0ad4eba15ce239aadbf24b120df2",
+      "render": "Shaddoll - Core.png",
+      "renderHash": "e32d3ce4975ff8a717f6af14adc9a6ed24b16e9220ae928cbb64f13bc5f332d4",
+      "renderPixelHash": "82fa4320e89caf8be5a27de0c7fc1567b58705826255da8e87bc5367801993a3"
+    },
+    {
+      "id": "card shaddoll-dragon",
+      "name": "Shaddoll - Dragon",
+      "manifestIndex": 66,
+      "sourceHash": "54d8c869fadc069d5308b6c643e2a84f27c8bce38b94c8369ae072b8a5cc6015",
+      "artworkHash": "58cfa3687ae3f81366046b4b5684ffec30baccd410bf55c31f5007a7d5119fe1",
+      "render": "Shaddoll - Dragon.png",
+      "renderHash": "da689532486c096b3e4826c2d19f36285dbab54f56afd12a4b14ac6ad3f41a97",
+      "renderPixelHash": "71c4a4a18feec047e630097a3a2be639cd957d398464c6360bd9925c3d4c343b"
+    },
+    {
+      "id": "card shaddoll-falco",
+      "name": "Shaddoll - Falco",
+      "manifestIndex": 67,
+      "sourceHash": "8f61ef48e4f60f2d34fbdc2b11f849de25319c0f81710fc424c2983d34f688fb",
+      "artworkHash": "477c08bb7784e4e69246ad135d236db1b34bb2fea77ccbac564f4fa043e778e3",
+      "render": "Shaddoll - Falco.png",
+      "renderHash": "481f88b180b620eae096fcb99b8e5161147732dd4853bb9c163cea4b0b5a4e0f",
+      "renderPixelHash": "568c206d3df5aba6d26a1811ad50c2eaf97b59cfa13c4cba420c50bf13c2b4cc"
+    },
+    {
+      "id": "card shaddoll-fusion",
+      "name": "Shaddoll - Fusion",
+      "manifestIndex": 68,
+      "sourceHash": "e6157863237ef909a307bae13f94581b0b529745f5b994899718832a9a823f4f",
+      "artworkHash": "05c1d00f82833bd8c6a8493e90587dc51e5e4b8ebd4759a71a5b6da0a0cb6479",
+      "render": "Shaddoll - Fusion.png",
+      "renderHash": "320d20d16a2df9a5415260e75b4fa32ebb985e55b241f1e3da297755adec0e13",
+      "renderPixelHash": "3bed7b4c0e81ad9c531e29c65edb6aea7aae4eebc87bac40462dea0425238137"
+    },
+    {
+      "id": "card shaddoll-hedgehog",
+      "name": "Shaddoll - Hedgehog",
+      "manifestIndex": 69,
+      "sourceHash": "90c17616b75b5d89ee11474a973d37fe42011ab70ede18d9c7c2ee5043607c9f",
+      "artworkHash": "c45ce0e62b384b77557cd8949ab6d2d57ea76ff9cfed49123489c020355164e2",
+      "render": "Shaddoll - Hedgehog.png",
+      "renderHash": "2e64ed6c070bb701867672cc39a3e3c262662574345b851060558878a88cc2b1",
+      "renderPixelHash": "036cb34f3e28cb657b417f4728c58a314dfb79dcfebc1e3fb32fdf9777a1d74c"
+    },
+    {
+      "id": "card shaddoll-hound",
+      "name": "Shaddoll - Hound",
+      "manifestIndex": 70,
+      "sourceHash": "146e86b654bf4a1b9c2edd96a24daf1df8a40096a5d33af426e61e5bc7e4c84f",
+      "artworkHash": "7c51433e96bf5a248e048e0ee74ec1d0830619fdda39fee66e68317a43897cfd",
+      "render": "Shaddoll - Hound.png",
+      "renderHash": "5997939d717fd041f980c19e68ab3c3afe5e790d10bb121e3f690aa64bac3f9a",
+      "renderPixelHash": "c186ed39213158f228e0796c9320bd2bc3bef4af0bf23d93949f99f2ea2aaec0"
+    },
+    {
+      "id": "card shaddoll-schism",
+      "name": "Shaddoll - Schism",
+      "manifestIndex": 71,
+      "sourceHash": "7889f28b975f8cef03f3c807b63187a779662550757567cd855b06fd7507a309",
+      "artworkHash": "ecf7dbc5389fec081c8402f74fae4bd2352e796bbcdcc640f801a52c4b706c9c",
+      "render": "Shaddoll - Schism.png",
+      "renderHash": "3ab0b2ce329fa8fad44c6c1a3689ecaae4e59f3b0cec2c156d82dc06768c6cc0",
+      "renderPixelHash": "91cf046a8cfad98feb8d1811e9ab3cbbe9827dd4b40a737854596918416c34be"
+    },
+    {
+      "id": "card shaddoll-squamata",
+      "name": "Shaddoll - Squamata",
+      "manifestIndex": 72,
+      "sourceHash": "57af60be093c7c6561693d8b29d3d7768cd4bf8ebd2b6f318be1e035ee956e0e",
+      "artworkHash": "e45407a42580657a1d264aef006dc487ebc5244f8b460e92b4d4b90c6193c15c",
+      "render": "Shaddoll - Squamata.png",
+      "renderHash": "7242594e516bd41b057fc2d4ca2adb297bda6d43223e0b13cbf144d2658e9eba",
+      "renderPixelHash": "536a861f7c3953b770ac281d4704bc339c59de88bdf3161c6d3b09d56ba3eb0d"
     },
     {
       "id": "card silent-honor-ark",
       "name": "Silent Honor ARK",
-      "manifestIndex": 49,
-      "sourceHash": "488a577c80d55784cfdb67eee70a877d973f8a0dac462a8ad48805363db323e5",
+      "manifestIndex": 73,
+      "sourceHash": "19db669c405074226da5261d7d5c91d84848842c9186110585bb9acb6ec87493",
       "artworkHash": "8cc1e8ed33495cb244456058214a3c9d10ec85f4e0a04af6d6739127bb2ce6ce",
       "render": "Silent Honor ARK.png",
-      "renderHash": "a7094d710a07c6870ead1908949b53d350f39eda1481b21abc4a4746fc402ed1",
-      "renderPixelHash": "c307100f67e2d9cc28870e875ba837ecee564c28b8ce470acf178276d7a94316"
+      "renderHash": "c3eb8958126d9325fdf5fb14d761929f8538144debad8867ba20214dcd9e9428",
+      "renderPixelHash": "5c6739dbd2c487d09d5b906ffef95c7bcf94c45d2d778444c777ed577b261e02"
+    },
+    {
+      "id": "card sinister-shadow-games",
+      "name": "Sinister Shadow Games",
+      "manifestIndex": 74,
+      "sourceHash": "eedea0a3f7f8657eaf7f5ffe767a8c05dccd9ed14fda28b5e6138200b021fd69",
+      "artworkHash": "6d4cd19967648244f3c69f5a29685953b2d53766cc128c3d8e48c6732d5bab17",
+      "render": "Sinister Shadow Games.png",
+      "renderHash": "df39d4a510934c2fa511ecfffac606326d664b772b84136e2fcd0446adda3018",
+      "renderPixelHash": "b7978916ea303256d9bf785f3434e17f1bba1a99517149e6d748ccccee944f17"
     },
     {
       "id": "card stealth-kragen",
       "name": "Stealth Kragen",
-      "manifestIndex": 50,
-      "sourceHash": "289f1ac87c57cf2baa7455efdfd2cd93191164161a97a973e154bbda54a8708a",
+      "manifestIndex": 75,
+      "sourceHash": "e7e6510d0be81c6c6438d0c5e3f9ef76bff94fc2f2b72adac5446fa2a41fa91b",
       "artworkHash": "49dff78c2092ff18cff6e2fa5847813147c27d33a106edc08e4a012cb7cfac03",
       "render": "Stealth Kragen.png",
-      "renderHash": "5fb810069144d91c328a3f95dc83b0ebe2c319543b0e2bfc3f33bb84a2eca5bf",
-      "renderPixelHash": "b6e4b1f71bdd5f2f4cc8e3dd2ea1e758b4f3a510912c70ab6ec6751731aa3853"
+      "renderHash": "01a4e839d3a1ef43113ea8d933b7f2ef3fbc7216310bf08e3a49d49653e8de68",
+      "renderPixelHash": "6f6882b4b321ee89aad7737a804980ddc275ee2b41cb1f251699b2e2d81cf22f"
     },
     {
       "id": "card tornado-dragon",
       "name": "Tornado Dragon",
-      "manifestIndex": 51,
-      "sourceHash": "de91d2ac821b7c81cc2d5154baadaad92e0f7dd378dc29de8526e1a75adab34b",
+      "manifestIndex": 76,
+      "sourceHash": "50578d8f5c97012a030d8f8d23a7174555f848c5297d1d6d4d05d2f0fe4917b9",
       "artworkHash": "7b2c1525784399e4c860a4ad87c1cd5af2a88da0aff67cdafdae2e2d98c43fd9",
       "render": "Tornado Dragon.png",
-      "renderHash": "7e8d915785ddfe0c6cee6b5f6a25b4b0cb9b8816fc7bb50be17d9734497c4db1",
-      "renderPixelHash": "f117e5863293af774b5af69779f66795021312b20d313860283361493a3c51b6"
+      "renderHash": "3b1d160dfe2e37e56f31e7455750ac27ccc08f399f3784b42cacb0f3e438e1bf",
+      "renderPixelHash": "48006fae42bfd7155d442f756390e42c7dfaffad75064f605dee1c2e3c51c59f"
     },
     {
       "id": "card tour-guide-from-the-underworld",
       "name": "Tour Guide From the Underworld",
-      "manifestIndex": 52,
-      "sourceHash": "b13247bac923545c859406c9b885e4cc60671858b5823a5cf2ad4cde0b98cf95",
+      "manifestIndex": 77,
+      "sourceHash": "e52a9e77dd4f2be66f05fe3eb2dbd205f03f4bb79a5765de1c2ed4d5e6c6044f",
       "artworkHash": "a0892c1d7fb971021d72675ccf0a7e0ad9f0c4cdb197af483c15323aa3d0be29",
       "render": "Tour Guide From the Underworld.png",
-      "renderHash": "97b41af245efc7f4fd62ce1036c9df5d8b25f52b02db6f352bb449712e542042",
-      "renderPixelHash": "ae48d995fc02a96ea48969ba46709f8f02e1a4084c11bb6bfe2ba13a97a56864"
+      "renderHash": "4ec97c97c92e875d2ef0bbb00510358104058c96dcb105a9630a39afd8b4a427",
+      "renderPixelHash": "b85daf62f89b0a9bbcefe586cea12ed26d9aec2d041a5a3160e966de8731eced"
     },
     {
       "id": "card upstart-goblin",
       "name": "Upstart Goblin",
-      "manifestIndex": 53,
-      "sourceHash": "cf34f5f6ece18602d6bf988f094ca38f810e9a2207720c246ffc8fcae36cd5fe",
+      "manifestIndex": 78,
+      "sourceHash": "8147d9a25e641fd69682853c2ea4c9470d482a0d7b009eb18d45120dc5c3b94c",
       "artworkHash": "dced6503787988ada6d11f9a2c0e146052e64264d2da9f94c9f4de527a7ea89d",
       "render": "Upstart Goblin.png",
-      "renderHash": "f11cc6449add9d9b61ea47027fe024c65b35eb399b95a3b815d4db692f0b1989",
-      "renderPixelHash": "e01cf003574a97dbb33ebd12f7eb8b59d6a4272f54d807a47b0f5d11cc765a9e"
+      "renderHash": "bd9f7086d606ee621f93ad65af491dc2505045caa4a8a85d1cb60ee4a63a8915",
+      "renderPixelHash": "5e066b182348d9d0fa9f4e5bf3f2b6a07e43ea2ee8a3512f4628b82cd9dc26bc"
     }
   ],
   "print": {
@@ -562,272 +812,397 @@
       {
         "id": "card ash-blossom-and-joyous-spring",
         "print": "Ash Blossom & Joyous Spring.png",
-        "printHash": "26e93df9f1a10607e264a5843da99760bef97033f0d69e6a025f0ef2a92bc2fe"
+        "printHash": "82887052c568dfe67c6c7b8c58fee44d10b5f39ab30e2bd2275a7469d8ebe9af"
       },
       {
         "id": "card bagooska",
         "print": "Bagooska.png",
-        "printHash": "ae2cd0e9da2a073db0dc9a056c333d9f2671c1834210974934e40622c8ff82ca"
+        "printHash": "d88901cd3c5285cded9174d94098bfe67d21484c20698e040a9bdf200aff68e9"
       },
       {
         "id": "card book-of-moon",
         "print": "Book of Moon.png",
-        "printHash": "fa202cedaf1d5ad31092a2ab613baac896a21ed46c6bc782f978996ef79101f8"
+        "printHash": "ae076a2328967284744d2b2ef0b79b4fb7ab8fc932a7af93b8e88220ef1302a4"
       },
       {
         "id": "card burning-abyss-alich",
         "print": "Burning Abyss - Alich.png",
-        "printHash": "ecd77b6ae9cfdd78c6067b1567729efffc12f21b1eaa4e34af40be3a00406539"
+        "printHash": "c751c0f06e248e885544c11ab680ebc9e3c4092d09e29a133dffdd84cb103169"
       },
       {
         "id": "card burning-abyss-barbar",
         "print": "Burning Abyss - Barbar.png",
-        "printHash": "7c60a97eca8fa4fd9f28d43293f6ad2c49eadee311d8d574d74bf7265bd14432"
+        "printHash": "a9a845261fc302b51bbbf6bf246d6276fd6f296912336686d861a7eb3f28a3e0"
       },
       {
         "id": "card burning-abyss-cagna",
         "print": "Burning Abyss - Cagna.png",
-        "printHash": "0db770a6c6babdadb881bda5cd72bf0c245b06355162a0bbd15e7e5f81f33e48"
+        "printHash": "f8bb7ea467a53ffcb443fc4b8cc25cdd80feeb623974e3b79e2151a48f6afa43"
       },
       {
         "id": "card burning-abyss-calcab",
         "print": "Burning Abyss - Calcab.png",
-        "printHash": "e34952bc00f34aee0557d3a1b244456a97f96f9ac9fb8c1b7497d540c668a5b3"
+        "printHash": "96435316a03b02b817c412663cf7f55c93660805d63efa2e6c6db9ecd837c8d4"
       },
       {
         "id": "card burning-abyss-cir",
         "print": "Burning Abyss - Cir.png",
-        "printHash": "c3b6ae9996490103389623d9f50cc2d5c6a22515d1eea8b16eb332b527744808"
+        "printHash": "390ac6a46997f9d4303e4bea1a5b66cc7c5c19be664947be06d6b6a3549cb106"
       },
       {
         "id": "card burning-abyss-dante",
         "print": "Burning Abyss - Dante.png",
-        "printHash": "b411f07ffe1c4110f784773de65ab3f4bb6d802a725698ab51283f566b244038"
+        "printHash": "3fad9c034bfec919e387e1c081d7e21df1beecef1935ad7b1b4821bec707b7f0"
       },
       {
         "id": "card burning-abyss-draghig",
         "print": "Burning Abyss - Draghig.png",
-        "printHash": "7cdc90af29f51140dfb78f0344f057d63236c80919ed5776999e64ab0b75823f"
+        "printHash": "8eba87cb3cae98173724ecc3fb6c5c16bf1b2ddc14684220a399591da2fb47cf"
       },
       {
         "id": "card burning-abyss-farfa",
         "print": "Burning Abyss - Farfa.png",
-        "printHash": "601336dde75531016b0375ff5c389f8d78899a8b0f3bfa4ecdf5b494517bad00"
+        "printHash": "0add1984b72be8e21507697b33689664142c2f1605e3d49782a9807ec3a07e51"
       },
       {
         "id": "card burning-abyss-fire-lake",
         "print": "Burning Abyss - Fire Lake.png",
-        "printHash": "5392feaad1083b21af75313e477a11442e26e962a3528263182026812cdee7f6"
+        "printHash": "fb4bda46731810d6c1fd6ead6eafe7187215c4aab3ced2519fc1e7e96a1d9f91"
       },
       {
         "id": "card burning-abyss-graff",
         "print": "Burning Abyss - Graff.png",
-        "printHash": "35a6656ae1d6c3ad48b7ce9aaeeec2c377fedb70581177c140357e1b2392cc88"
+        "printHash": "9b5d2fd6b7d802284ec95a58696bd34df46ebbf064b63f0791303f8b1aead281"
       },
       {
         "id": "card burning-abyss-libic",
         "print": "Burning Abyss - Libic.png",
-        "printHash": "f72e82670ab175838f27f93259c49d25ca192ff00ebe6eb52cd610818400bb7e"
+        "printHash": "dcd5dc311d500dcd06e6b3c9bdb143cbb00c9564dd13542b8f1a18c28905d3bb"
       },
       {
         "id": "card burning-abyss-rubic",
         "print": "Burning Abyss - Rubic.png",
-        "printHash": "d7615dcdd889363c2095cee338098797d6b8d77385cbaa3a48b490d0b2334b79"
+        "printHash": "824d5a0d9f2902d3f570f551790ba52216cca7a11b5128b986e34f44538a4476"
       },
       {
         "id": "card burning-abyss-scarm",
         "print": "Burning Abyss - Scarm.png",
-        "printHash": "644d7ceeaab8a60b12803aa012d0fe78589d7fe5277610625c11a2ceff201869"
+        "printHash": "86ca4046c4c8e11df6e6b1b6f78187204231f853cea9ad3dac6f6bdcdb4e7a8a"
       },
       {
         "id": "card burning-abyss-traveler",
         "print": "Burning Abyss - Traveler.png",
-        "printHash": "8b758f30101941180e4923f5ca89bc288bdd4bd3f019766a031fb743edcc2936"
+        "printHash": "091df165b5132c36cfb6a8fbfa8fde248fdb72025ed2217726500dd25b965b0b"
       },
       {
         "id": "card burning-abyss-virgil",
         "print": "Burning Abyss - Virgil.png",
-        "printHash": "cc2b22fa8ba021c2d00cc80eafc29c825fd620369ca34b8dbfaf63ccee78d3f3"
+        "printHash": "b5f584b3d5e83e0b70f69a5a3834dc1474292806d048505611328f07a53db6a8"
+      },
+      {
+        "id": "card curse-of-the-shadow-prison",
+        "print": "Curse of the Shadow Prison.png",
+        "printHash": "e8265cfef8fa271e6749dd2c2562a970fbb543e8e272f919fac05f0e724187cb"
       },
       {
         "id": "card d-d-crow",
         "print": "D.D. Crow.png",
-        "printHash": "6e0fe2b6a6fe0acdd4606e93342d7ed7d3503cfa425ef16c462168e079e402b0"
+        "printHash": "e857d5fb6bb26f11a3f844a8ffd8e622d2a5ed0413905d3a8048530c942a23fb"
       },
       {
         "id": "card daigusto-emeral",
         "print": "Daigusto Emeral.png",
-        "printHash": "2cf604c82cd6330c54004cfe5f2c8b7d3c41bb953a661bb89a75fff18cc45958"
+        "printHash": "bcb208a65c493fe3669e490072cbbc411ad29e4585b9d482d81b2feef3c92959"
       },
       {
         "id": "card dark-hole",
         "print": "Dark Hole.png",
-        "printHash": "37fe11ac72218de2a7ca74a7f2f42a6f0820ff644e517003c1f4f51d4bfe3c84"
+        "printHash": "e4728e9229db42a90fed2ecb2c30505fb803990d7d7a2a26e76d68a603849421"
       },
       {
         "id": "card downerd-magician",
         "print": "Downerd Magician.png",
-        "printHash": "0eb7e2616f40e9ef7582aaf23d96c49ed0009b9e96feb6924f88fb54fd8a70fd"
+        "printHash": "3047adc548ca3862619d89d7e3cdb48e719387d31a774f2d150808e5629e0ac4"
       },
       {
         "id": "card effect-veiler",
         "print": "Effect Veiler.png",
-        "printHash": "cd38f96a915e6889fb7af0aad25d85a1b178baf32031c108d3c83c07cf12115e"
+        "printHash": "c51d7f372e71f77dbfed3a6acb208d8f6c82d39443b0a128e646089271af3104"
+      },
+      {
+        "id": "card el-shaddoll-anoyatyllis",
+        "print": "El Shaddoll - Anoyatyllis.png",
+        "printHash": "f5856f57c70422a93f07f27bc8a206c6f956e6ed3d39749ea7387cfb1acc215d"
+      },
+      {
+        "id": "card el-shaddoll-apkallone",
+        "print": "El Shaddoll - Apkallone.png",
+        "printHash": "c0b046d2b031b5847a2e94c7ff0340e5d10567bdf0fa441a872d69149b497490"
+      },
+      {
+        "id": "card el-shaddoll-construct",
+        "print": "El Shaddoll - Construct.png",
+        "printHash": "7719b1242b0e0d469e4f88e8ae067ce44433be17ba32d3c461eaada235291cbf"
+      },
+      {
+        "id": "card el-shaddoll-fusion",
+        "print": "El Shaddoll - Fusion.png",
+        "printHash": "c3668ab711febdb397c8371b6d8edb55669846df48543034fcaeb5c01cff983c"
+      },
+      {
+        "id": "card el-shaddoll-grysta",
+        "print": "El Shaddoll - Grysta.png",
+        "printHash": "30b112c22e384fc90513600556fc0ff268d095910950080417a5915b4e2a07b4"
+      },
+      {
+        "id": "card el-shaddoll-shekhinaga",
+        "print": "El Shaddoll - Shekhinaga.png",
+        "printHash": "b67b8ae9d79e657f6cd4e35786cd9abea6c8c06dceeb48b92c16ee5048fb2b70"
+      },
+      {
+        "id": "card el-shaddoll-wendigo",
+        "print": "El Shaddoll - Wendigo.png",
+        "printHash": "732f39b4ecafb1408635274d2279d50b6b32b6185a561efa513b221c00e37bf6"
+      },
+      {
+        "id": "card el-shaddoll-winda",
+        "print": "El Shaddoll - Winda.png",
+        "printHash": "21f511a72fd97ce0a7fe25b7fe86ea0c25c00c168de2166d54518e3522596bee"
       },
       {
         "id": "card evilswarm-exciton-knight",
         "print": "Evilswarm Exciton Knight.png",
-        "printHash": "6800cb739e45e4840d9b65642c588fdae40ea03157aa6c8ab427a9aa0f8b02f0"
+        "printHash": "b053fde203473da0a4327c44a1f087e99f9bd44574b15d11af7673a5adf08295"
       },
       {
         "id": "card foolish-burial",
         "print": "Foolish Burial.png",
-        "printHash": "019f4e5052377921536cd5e2387406e7feb8b9a48f2fff3fecdd82637cd3814d"
+        "printHash": "ee2b27c48e1b6bd279bb828dc2a794bf2d3839c4d71631360895583f281dafe9"
       },
       {
         "id": "card gagaga-cowboy",
         "print": "Gagaga Cowboy.png",
-        "printHash": "af33c76b963dcdca2249f36bf4d5675ed9a35d375ef91aed74ec561bef830d29"
+        "printHash": "95004500656bc0fc11bdb7aa9fb0623ff76e6e62b3fb52d53786a40c27608aec"
+      },
+      {
+        "id": "card hel-shaddoll-hollow",
+        "print": "Hel Shaddoll - Hollow.png",
+        "printHash": "7d94591d3ce167e41e8fcc8d99e934e24a64a007d77ab96d7fa44cb7051c0545"
       },
       {
         "id": "card herald-of-the-arc-light",
         "print": "Herald of the Arc Light.png",
-        "printHash": "68ddc41de714aabe7cd487d9a63214a6ce04d2c03ba5e103041dbc89b93b2926"
+        "printHash": "a875ade9f0cd995e0f7086f4667d30978bd893cf6670f9cc79319a46241f4960"
       },
       {
         "id": "card karma-cut",
         "print": "Karma Cut.png",
-        "printHash": "e51f9fd4403792755409ca5c5ff150130a8e170c634150f38737944ea8c6e5b0"
+        "printHash": "0ef783b504c82d0ff97774a562ef12782ab970e5e9da187f934410d852885cd5"
       },
       {
         "id": "card leviair-the-sea-dragon",
         "print": "Leviair the Sea Dragon.png",
-        "printHash": "202a760af989229041e9f16ff56111be9de1a13954aba2d39b3e2b6f61748310"
+        "printHash": "56ec45156c499b04994caa38b8957792ffd611e73c50ee12d358dae4aff23517"
       },
       {
         "id": "card manju-of-the-ten-thousand-hands",
         "print": "Manju of the Ten Thousand Hands.png",
-        "printHash": "6c08d86025df24560844c5b68c8ea380a4928eb4be5db2525e88eeb775e4ca5e"
+        "printHash": "4df6603c4387cb39f41005b1c9afbdfd17b03737f8d63463cd26c61efcd7e8e5"
       },
       {
         "id": "card maxx-c",
         "print": "Maxx \u201cC\u201d.png",
-        "printHash": "6ca1750d66165a3a0d6f6fad80f9ef4a604270753a78b7d5353e3c59029c1c50"
+        "printHash": "eb93ee6e5f30030a7702b9a0ba1d84148a9dd4f9f04daaf009850850b32801ac"
+      },
+      {
+        "id": "card nael-shaddoll-ariel",
+        "print": "Nael Shaddoll - Ariel.png",
+        "printHash": "6ab6da1ab75a941059afd9bde287b2dc9a38e43a63587effe17e63b744f4d7fc"
       },
       {
         "id": "card nekroz-brionac",
         "print": "Nekroz - Brionac.png",
-        "printHash": "313df800a7c280c1711ef416cca461c39fb6dc4d1b2006522b0a413762bb051e"
+        "printHash": "94e6086211813c3e5dfa293aa02d8965572bd70ba66b30051ebc74d0cb47174a"
       },
       {
         "id": "card nekroz-catastor",
         "print": "Nekroz - Catastor.png",
-        "printHash": "c387c9909cb252e51b38c0047af392545461ba5c70419cdd9046b1e1b54cb9b2"
+        "printHash": "792ea77581cb46335d0969f72dc495eb078e5eae2dd1d3e8bea5894556721683"
       },
       {
         "id": "card nekroz-clausolas",
         "print": "Nekroz - Clausolas.png",
-        "printHash": "2b319e72744187f6910b48639161376b149997ca06f566410e115eb380641612"
+        "printHash": "bea4c73e8b0e8b3112de733169f819badeecc0ec0a9b4ecb7147c6643fe398db"
       },
       {
         "id": "card nekroz-cycle",
         "print": "Nekroz - Cycle.png",
-        "printHash": "bb7e54f469ed9d99f9c89688ff13b67d7aee1bd3f288e5fab66a00c2fb39f885"
+        "printHash": "7d1e058273c7f149766dc35cadf0205a5d38f05f31f9499fb4a118cc02b749ef"
       },
       {
         "id": "card nekroz-dance-princess",
         "print": "Nekroz - Dance Princess.png",
-        "printHash": "69588ab5b6a0cb6016ecbc66b316f5e693734e4b390c217b8325f7858ed8ecb6"
+        "printHash": "2168e574e30d96b9e12413a29e0d7c26ffa9b493cee7a76c092729a0d6f99b26"
       },
       {
         "id": "card nekroz-decisive-armor",
         "print": "Nekroz - Decisive Armor.png",
-        "printHash": "b2868c62742c3bd17687f76f4e564a260dadf5f80114c37e193c5f0a4a93213f"
+        "printHash": "19c154afa9224e085138c3b6ab8a33aba8cc1bbe224609141b8fa434016a1d4e"
       },
       {
         "id": "card nekroz-exa",
         "print": "Nekroz - Exa.png",
-        "printHash": "656dfdf20dd6d981f10c2928c03b49b3949ccb277cb21fda6c6204e590e233ad"
+        "printHash": "7c733c28b1a2a586e31de82837fb459d54b1f9bc4e0f441fb8e53d190575eff2"
       },
       {
         "id": "card nekroz-great-sorcerer",
         "print": "Nekroz - Great Sorcerer.png",
-        "printHash": "1dadc3166095b3ee74384f9423a023276893d6ec04e7c4f2de7e1789d5ae171e"
+        "printHash": "9ea631baa5c9444353f8b95ae8b937e83d73e5059c29c48d17b404c873f8d7aa"
       },
       {
         "id": "card nekroz-gungnir",
         "print": "Nekroz - Gungnir.png",
-        "printHash": "eac3a95d855780aead10c3197a73070c24f29d81b1a085354d8864f448d6a32f"
+        "printHash": "c0e9cc9cf7733e1cc69e5c66c42c583ee24099516e0b70479c75462bd82c149a"
       },
       {
         "id": "card nekroz-kaleidoscope",
         "print": "Nekroz - Kaleidoscope.png",
-        "printHash": "770f166c4088921c8e54382e9b8dd47f6ea9c37bbc2d763a2f9b260c7c866293"
+        "printHash": "885ead6465bd2779dca6977ef8853e34fde636be8f5e18b45c099f8f1b95bf52"
       },
       {
         "id": "card nekroz-mirror",
         "print": "Nekroz - Mirror.png",
-        "printHash": "8a3e158aaf3c97a9053b7efcc1919413e2d4bb2440d10eb0539f899d76f20f71"
+        "printHash": "bcc3b0bf227f1758e9efe5aa4ce77509aa27a2e1127a52a6eb1a2d6aba1891ed"
       },
       {
         "id": "card nekroz-shurit",
         "print": "Nekroz - Shurit.png",
-        "printHash": "7c2b23d0370f910b8b9a583454088bd7dfe75efcd59abfbf691b8aa2c9cce729"
+        "printHash": "10bbb551e94e8752ee994f06448de098ddd8c8b251c0309a64bb61409096016c"
       },
       {
         "id": "card nekroz-trishula",
         "print": "Nekroz - Trishula.png",
-        "printHash": "414a470aa67f67360ac9506be31ad0471bb66975e3eb1d5f74a223f495e9bc7c"
+        "printHash": "34fec78dab6691a8ce5910eaeea5211100a46394a6b8a3a098370e90e7b27d72"
       },
       {
         "id": "card nekroz-unicore",
         "print": "Nekroz - Unicore.png",
-        "printHash": "f78ff75a06edab6d15328e681dd71e90fc6cfaa7fec2f75f631f23f5bece2781"
+        "printHash": "00bb939b0883ccba1fb67c9903c9800c17ad40fb6fa826c47b8a47ffea417a2d"
       },
       {
         "id": "card nekroz-valkyrus",
         "print": "Nekroz - Valkyrus.png",
-        "printHash": "0d35b2bd1d87fa2d61f7b095277c408d30aaf3cdeb4796edcab56e736d932d18"
+        "printHash": "825c5ce9c93e32f0c7d88fb19566692a63b066e7cd63570454ae78afd20d454f"
       },
       {
         "id": "card phoenix-wing-wind-blast",
         "print": "Phoenix Wing Wind Blast.png",
-        "printHash": "4112f3642c0f807f5b34132cea7d72d7335bb648df948630a2bb4d6b8bdcfea1"
+        "printHash": "671d889d7625f6a5c65cd89d0a50ff664c41cc580893958128ba7ac79ff326b1"
       },
       {
         "id": "card preparation-of-rites",
         "print": "Preparation of Rites.png",
-        "printHash": "7732fe75ef25b1b3d9edf6adee15304e2e9c906f13e3f276ea3df6ecd5b4d147"
+        "printHash": "ea82d3e4cfca29d55a135a48ceb9b93d8b8ea21c7495d66c59329149591ca963"
+      },
+      {
+        "id": "card puru-shaddoll-aeon",
+        "print": "Puru Shaddoll - Aeon.png",
+        "printHash": "5c270ab8a8d01519520b807bea6d3ffdc62947d606d0efab76c2b4d6ccae94a0"
+      },
+      {
+        "id": "card qad-shaddoll-keios",
+        "print": "Qad Shaddoll - Keios.png",
+        "printHash": "16dd04c439daf5e75e2b3510945cff21a56facd2446425cda8cc5c867e13ffc5"
+      },
+      {
+        "id": "card ree-shaddoll-wendi",
+        "print": "Ree Shaddoll - Wendi.png",
+        "printHash": "6efb99ecf02381a90a93d5feda797a23a41dd8a4293fb0d6bbbb06a9228dbad4"
+      },
+      {
+        "id": "card resh-shaddoll-incarnation",
+        "print": "Resh Shaddoll - Incarnation.png",
+        "printHash": "ac655a9e7aa7ff5dd07a6bd58d8b564a8df326409a3426ac4afc4277c7c25dd4"
       },
       {
         "id": "card senju-of-the-thousand-hands",
         "print": "Senju of the Thousand Hands.png",
-        "printHash": "48d9c34d051f4ee3f47fec45f4b7569b5766046783a024b034daf4e5b44b3dba"
+        "printHash": "cff53ca3d00cad877ccc76a3a328e2669674ed82be1b2e7f9bca58052e0d1e38"
+      },
+      {
+        "id": "card shaddoll-beast",
+        "print": "Shaddoll - Beast.png",
+        "printHash": "7136a0a325b814f5993bc748df1e4a276a510c3a46a30f83e402b884327e84f8"
+      },
+      {
+        "id": "card shaddoll-core",
+        "print": "Shaddoll - Core.png",
+        "printHash": "ac47c54be4dceaf097741964b876c79f76a815f39ada09ae07044ad85d50748f"
+      },
+      {
+        "id": "card shaddoll-dragon",
+        "print": "Shaddoll - Dragon.png",
+        "printHash": "2b64738c40bfba0bf90172716a7e89e5e8c117fdc7ba9fb6cf879a67bea056ef"
+      },
+      {
+        "id": "card shaddoll-falco",
+        "print": "Shaddoll - Falco.png",
+        "printHash": "7c629cc5fb9e5698712e7c9dbafb88f68330c9b9b411ea411ea6d8a4274748cc"
+      },
+      {
+        "id": "card shaddoll-fusion",
+        "print": "Shaddoll - Fusion.png",
+        "printHash": "629873fbf17d87662cbec2c1e84fc09a8aee166df922d13c13980860c00d4bce"
+      },
+      {
+        "id": "card shaddoll-hedgehog",
+        "print": "Shaddoll - Hedgehog.png",
+        "printHash": "c39190d785eae7d5b05fcd8a60867da832c2b04994857888c84d8ae3acdef47e"
+      },
+      {
+        "id": "card shaddoll-hound",
+        "print": "Shaddoll - Hound.png",
+        "printHash": "76a718bf868c2e88b333ae124fef5a6db7662430e0f846db65a4991a6651f9cb"
+      },
+      {
+        "id": "card shaddoll-schism",
+        "print": "Shaddoll - Schism.png",
+        "printHash": "df5ba490c593aa3ea5bb66dcc03333702dc0952f95f090f8e51ba8ddcdd2f2c2"
+      },
+      {
+        "id": "card shaddoll-squamata",
+        "print": "Shaddoll - Squamata.png",
+        "printHash": "7f1e1b5bacf3b837f276b5c493b3e8a32c2df7658ffce172ce8e73176ce4355b"
       },
       {
         "id": "card silent-honor-ark",
         "print": "Silent Honor ARK.png",
-        "printHash": "e2d6bb1fc2052a01e8e6ddd24b143fa6391431df691c09bf87004b490e54c0df"
+        "printHash": "e286cffe46082248d63533f3107558f716d2524ea58e57fe727fc9508ba6a335"
+      },
+      {
+        "id": "card sinister-shadow-games",
+        "print": "Sinister Shadow Games.png",
+        "printHash": "80ccacba7c330621cc42bf5311bbded9e4e027cb7b299e9a1c0d31aab1715190"
       },
       {
         "id": "card stealth-kragen",
         "print": "Stealth Kragen.png",
-        "printHash": "d6ca0611b187665da677415efa476dcb9aa40905608ed5a84d074ce1395b1846"
+        "printHash": "fb6b9811672f676c200a6c1f594b778a00558936599272b46fa9f041933ad173"
       },
       {
         "id": "card tornado-dragon",
         "print": "Tornado Dragon.png",
-        "printHash": "976802b705c636dcf1b574d7c086fb42a96e5c2d2477b9ca20c44905fd881858"
+        "printHash": "413e9a8e94d6d2be43e18b1f3857fb62e9d7a058c8ff42ebcef82bdd3823d69f"
       },
       {
         "id": "card tour-guide-from-the-underworld",
         "print": "Tour Guide From the Underworld.png",
-        "printHash": "2a853a13d0f97c91d4c2b1300ccee638b1502a3d19cc69f56657b400cd9c0ec5"
+        "printHash": "0077510a19ce51953c97f2e2e0022f2e457e2af932a34048b504572864b20c75"
       },
       {
         "id": "card upstart-goblin",
         "print": "Upstart Goblin.png",
-        "printHash": "5764b1bd81f18ee9c859d5fa9f2265b0006cc8bf8249c4ec12bf11d5a1499437"
+        "printHash": "168b519e54966e186c80c1b770e4a51950bc6ca6311f613734abee8521831a13"
       }
     ]
   }

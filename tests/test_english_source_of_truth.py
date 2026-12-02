@@ -15,7 +15,7 @@ INTENTIONAL_UNINCLUDED_CARDS: dict[str, set[str]] = {
     # Empty draft shell: Nekroz cards live only in active development.
     "03_YGO_Nekroz.mse-set": set(),
 }
-EMPTY_DRAFT_PROJECTS = {"03_YGO_Nekroz.mse-set"}
+EMPTY_DRAFT_PROJECTS = {"02_YGO_Shaddoll.mse-set", "03_YGO_Nekroz.mse-set"}
 # D-001: the live lifecycle is cards_mse/{00_drafts,01_alpha,02_beta,03_release}
 # plus a per-package open/locked status. Every token below names a path scheme
 # that the restructuring retired; none of them may reappear in tracked content.

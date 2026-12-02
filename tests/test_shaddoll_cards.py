@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT = ROOT / "cards_mse/00_drafts/02_shaddoll/02_YGO_Shaddoll.mse-set"
+PROJECT = ROOT / "cards_mse/01_alpha/LOTA-0001-Alpha_0.1/01_YGO_Legend_of_the_Alpha.mse-set"
+DRAFT = ROOT / "cards_mse/00_drafts/02_shaddoll/02_YGO_Shaddoll.mse-set"
 DOCS = ROOT / "docs/02_shaddoll"
 
 
@@ -13,7 +14,8 @@ class ShaddollCardsTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.set_text = (PROJECT / "set").read_text(encoding="utf-8-sig")
-        cls.includes = re.findall(r"(?m)^include_file:\s*(.+)$", cls.set_text)
+        cls.includes = [name for name in re.findall(r"(?m)^include_file:\s*(.+)$", cls.set_text)
+                        if "shaddoll" in name or name in {"card curse of the shadow prison", "card sinister shadow games"}]
 
     def card(self, filename: str) -> str:
         return (PROJECT / filename).read_text(encoding="utf-8-sig")
@@ -21,7 +23,8 @@ class ShaddollCardsTest(unittest.TestCase):
     def test_set_is_complete_and_english(self) -> None:
         self.assertEqual(len(self.includes), 25)
         self.assertEqual(len(self.includes), len(set(self.includes)))
-        self.assertEqual({path.name for path in PROJECT.glob("card *")}, set(self.includes))
+        self.assertTrue(all((PROJECT / name).is_file() for name in self.includes))
+        self.assertEqual(list(DRAFT.glob("card *")), [])
         self.assertIn("set_language: EN", self.set_text)
         self.assertIn("card_language: English", self.set_text)
 

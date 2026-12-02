@@ -5,7 +5,7 @@ stylesheet: sevenhalf
 stylesheet_version: 2024-05-30
 set_info:
 	title: Essentia -- Legend of the Alpha Alpha
-	description: Legend of the Alpha Alpha_0.1 cards for Burning Abyss and Nekroz test decks.
+	description: Legend of the Alpha Alpha_0.1 cards for Burning Abyss, Nekroz, and Shaddoll test decks.
 	artist: Legend of the Alpha Alpha
 	set_code: LOTA
 	set_language: EN
@@ -75,19 +75,30 @@ include_file: card burning-abyss-rubic
 include_file: card burning-abyss-scarm
 include_file: card burning-abyss-traveler
 include_file: card burning-abyss-virgil
+include_file: card curse-of-the-shadow-prison
 include_file: card d-d-crow
 include_file: card daigusto-emeral
 include_file: card dark-hole
 include_file: card downerd-magician
 include_file: card effect-veiler
+include_file: card el-shaddoll-anoyatyllis
+include_file: card el-shaddoll-apkallone
+include_file: card el-shaddoll-construct
+include_file: card el-shaddoll-fusion
+include_file: card el-shaddoll-grysta
+include_file: card el-shaddoll-shekhinaga
+include_file: card el-shaddoll-wendigo
+include_file: card el-shaddoll-winda
 include_file: card evilswarm-exciton-knight
 include_file: card foolish-burial
 include_file: card gagaga-cowboy
+include_file: card hel-shaddoll-hollow
 include_file: card herald-of-the-arc-light
 include_file: card karma-cut
 include_file: card leviair-the-sea-dragon
 include_file: card manju-of-the-ten-thousand-hands
 include_file: card maxx-c
+include_file: card nael-shaddoll-ariel
 include_file: card nekroz-brionac
 include_file: card nekroz-catastor
 include_file: card nekroz-clausolas
@@ -105,8 +116,22 @@ include_file: card nekroz-unicore
 include_file: card nekroz-valkyrus
 include_file: card phoenix-wing-wind-blast
 include_file: card preparation-of-rites
+include_file: card puru-shaddoll-aeon
+include_file: card qad-shaddoll-keios
+include_file: card ree-shaddoll-wendi
+include_file: card resh-shaddoll-incarnation
 include_file: card senju-of-the-thousand-hands
+include_file: card shaddoll-beast
+include_file: card shaddoll-core
+include_file: card shaddoll-dragon
+include_file: card shaddoll-falco
+include_file: card shaddoll-fusion
+include_file: card shaddoll-hedgehog
+include_file: card shaddoll-hound
+include_file: card shaddoll-schism
+include_file: card shaddoll-squamata
 include_file: card silent-honor-ark
+include_file: card sinister-shadow-games
 include_file: card stealth-kragen
 include_file: card tornado-dragon
 include_file: card tour-guide-from-the-underworld

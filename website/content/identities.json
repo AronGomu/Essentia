@@ -469,7 +469,10 @@
       "retired": false,
       "role": "support",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card curse of the shadow prison"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card curse of the shadow prison",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card curse of the shadow prison"
+      ],
       "stableId": "curse-of-the-shadow-prison",
       "withdrawn": false
     },
@@ -548,7 +551,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - anoyatyllis"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - anoyatyllis",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - anoyatyllis"
+      ],
       "stableId": "el-shaddoll-anoyatyllis",
       "withdrawn": false
     },
@@ -557,7 +563,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - apkallone"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - apkallone",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - apkallone"
+      ],
       "stableId": "el-shaddoll-apkallone",
       "withdrawn": false
     },
@@ -566,7 +575,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - construct"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - construct",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - construct"
+      ],
       "stableId": "el-shaddoll-construct",
       "withdrawn": false
     },
@@ -575,7 +587,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - fusion"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - fusion",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - fusion"
+      ],
       "stableId": "el-shaddoll-fusion",
       "withdrawn": false
     },
@@ -584,7 +599,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - grysta"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - grysta",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - grysta"
+      ],
       "stableId": "el-shaddoll-grysta",
       "withdrawn": false
     },
@@ -593,7 +611,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - shekhinaga"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - shekhinaga",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - shekhinaga"
+      ],
       "stableId": "el-shaddoll-shekhinaga",
       "withdrawn": false
     },
@@ -602,7 +623,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - wendigo"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - wendigo",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - wendigo"
+      ],
       "stableId": "el-shaddoll-wendigo",
       "withdrawn": false
     },
@@ -611,7 +635,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card el shaddoll - winda"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card el shaddoll - winda",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card el shaddoll - winda"
+      ],
       "stableId": "el-shaddoll-winda",
       "withdrawn": false
     },
@@ -721,7 +748,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card hel shaddoll - hollow"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card hel shaddoll - hollow",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card hel shaddoll - hollow"
+      ],
       "stableId": "hel-shaddoll-hollow",
       "withdrawn": false
     },
@@ -898,7 +928,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card nael shaddoll - ariel"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card nael shaddoll - ariel",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card nael shaddoll - ariel"
+      ],
       "stableId": "nael-shaddoll-ariel",
       "withdrawn": false
     },
@@ -1139,7 +1172,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card puru shaddoll - aeon"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card puru shaddoll - aeon",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card puru shaddoll - aeon"
+      ],
       "stableId": "puru-shaddoll-aeon",
       "withdrawn": false
     },
@@ -1148,7 +1184,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card qad shaddoll - keios"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card qad shaddoll - keios",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card qad shaddoll - keios"
+      ],
       "stableId": "qad-shaddoll-keios",
       "withdrawn": false
     },
@@ -1175,7 +1214,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card ree shaddoll - wendi"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card ree shaddoll - wendi",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card ree shaddoll - wendi"
+      ],
       "stableId": "ree-shaddoll-wendi",
       "withdrawn": false
     },
@@ -1184,7 +1226,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card resh shaddoll - incarnation"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card resh shaddoll - incarnation",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card resh shaddoll - incarnation"
+      ],
       "stableId": "resh-shaddoll-incarnation",
       "withdrawn": false
     },
@@ -1225,7 +1270,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - beast"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - beast",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - beast"
+      ],
       "stableId": "shaddoll-beast",
       "withdrawn": false
     },
@@ -1234,7 +1282,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - core"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - core",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - core"
+      ],
       "stableId": "shaddoll-core",
       "withdrawn": false
     },
@@ -1243,7 +1294,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - dragon"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - dragon",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - dragon"
+      ],
       "stableId": "shaddoll-dragon",
       "withdrawn": false
     },
@@ -1252,7 +1306,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - falco"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - falco",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - falco"
+      ],
       "stableId": "shaddoll-falco",
       "withdrawn": false
     },
@@ -1261,7 +1318,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - fusion"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - fusion",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - fusion"
+      ],
       "stableId": "shaddoll-fusion",
       "withdrawn": false
     },
@@ -1270,7 +1330,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - hedgehog"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - hedgehog",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - hedgehog"
+      ],
       "stableId": "shaddoll-hedgehog",
       "withdrawn": false
     },
@@ -1279,7 +1342,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - hound"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - hound",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - hound"
+      ],
       "stableId": "shaddoll-hound",
       "withdrawn": false
     },
@@ -1288,7 +1354,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - schism"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - schism",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - schism"
+      ],
       "stableId": "shaddoll-schism",
       "withdrawn": false
     },
@@ -1297,7 +1366,10 @@
       "retired": false,
       "role": "member",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card shaddoll - squamata"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card shaddoll - squamata",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card shaddoll - squamata"
+      ],
       "stableId": "shaddoll-squamata",
       "withdrawn": false
     },
@@ -1318,7 +1390,10 @@
       "retired": false,
       "role": "support",
       "routeAliases": [],
-      "sources": ["02_YGO_Shaddoll.mse-set/card sinister shadow games"],
+      "sources": [
+        "02_YGO_Shaddoll.mse-set/card sinister shadow games",
+        "01_YGO_Legend_of_the_Alpha.mse-set/card sinister shadow games"
+      ],
       "stableId": "sinister-shadow-games",
       "withdrawn": false
     },

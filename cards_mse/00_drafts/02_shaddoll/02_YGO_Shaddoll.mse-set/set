@@ -28,31 +28,6 @@ styling:
 		overlay:
 	magic-sevenhalf:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-include_file: card curse of the shadow prison
-include_file: card el shaddoll - anoyatyllis
-include_file: card el shaddoll - apkallone
-include_file: card el shaddoll - construct
-include_file: card el shaddoll - fusion
-include_file: card el shaddoll - grysta
-include_file: card el shaddoll - shekhinaga
-include_file: card el shaddoll - wendigo
-include_file: card el shaddoll - winda
-include_file: card hel shaddoll - hollow
-include_file: card nael shaddoll - ariel
-include_file: card puru shaddoll - aeon
-include_file: card qad shaddoll - keios
-include_file: card ree shaddoll - wendi
-include_file: card resh shaddoll - incarnation
-include_file: card shaddoll - beast
-include_file: card shaddoll - core
-include_file: card shaddoll - dragon
-include_file: card shaddoll - falco
-include_file: card shaddoll - fusion
-include_file: card shaddoll - hedgehog
-include_file: card shaddoll - hound
-include_file: card shaddoll - schism
-include_file: card shaddoll - squamata
-include_file: card sinister shadow games
 version_control:
 	type: none
 apprentice_code: 
